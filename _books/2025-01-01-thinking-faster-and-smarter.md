@@ -3,6 +3,8 @@ title: "Think Faster, Talk Smarter"
 author: "Matt Abrahams"
 date: 2025-04-15
 collection: books
+cover: "Think Faster"
+cover_color: "#4a5568"
 ---
 
 

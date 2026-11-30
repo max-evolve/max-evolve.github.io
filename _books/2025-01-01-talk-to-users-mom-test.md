@@ -3,6 +3,8 @@ title: "The Mom Test"
 author: "Rob Fitzpatrick"
 date: 2022-05-15
 collection: books
+cover: "Mom Test"
+cover_color: "#7a6248"
 ---
 
 ## How to talk to users?

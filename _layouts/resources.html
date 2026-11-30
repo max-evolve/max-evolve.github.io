@@ -2,18 +2,37 @@
 layout: archive
 ---
 
+<h1 class="visually-hidden">Resources</h1>
+
 <div class="section-index-list resources-index">
   {% for section in site.data.resources.sections %}
-    <section class="resources-section">
+    <section class="notice resources-section">
       <h2 class="section-index-group__label">{{ section.title }}</h2>
       {% if section.intro %}
         <p class="resources-section__intro">{{ section.intro }}</p>
       {% endif %}
-      <div class="section-index-group__items">
-        {% for item in section.items %}
-          {% include resources-item.html item=item depth=0 %}
-        {% endfor %}
-      </div>
+      {% if section.items %}
+        <div class="section-index-group__items">
+          {% for item in section.items %}
+            {% include resources-item.html item=item %}
+          {% endfor %}
+        </div>
+      {% endif %}
+      {% if section.cards %}
+        <div class="interview-questions">
+          {% if section.cards.intro %}
+            <div class="interview-questions__intro">{{ section.cards.intro | markdownify }}</div>
+          {% endif %}
+          <div class="interview-questions__grid">
+            {% for item in section.cards.items %}
+              <a class="interview-card" href="{{ item.url | relative_url }}">
+                <span class="interview-card__title">{{ item.title }}</span>
+                <span class="interview-card__summary">{{ item.summary }}</span>
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
     </section>
   {% endfor %}
 </div>

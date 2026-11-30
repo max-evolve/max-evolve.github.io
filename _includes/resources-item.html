@@ -1,7 +1,6 @@
-{% include section-index-row.html title=include.item.title url=include.item.url depth=include.depth %}
-{% if include.item.children %}
-  {% for child in include.item.children %}
-    {% capture child_depth %}{{ include.depth | default: 0 | plus: 1 }}{% endcapture %}
-    {% include resources-item.html item=child depth=child_depth %}
-  {% endfor %}
-{% endif %}
+{% assign linked = site.resources | where: "url", include.item.url | first %}
+{% assign link_title = linked.title | default: include.item.title %}
+{% include section-index-row.html title=link_title url=include.item.url %}
+{% for child in include.item.children %}
+  {% include resources-item.html item=child %}
+{% endfor %}

@@ -1,11 +1,13 @@
 main:
   - title: "Thoughtfolio"
-    url: /posts/
+    url: /
   - title: "Resources"
     url: /resource-head-page/
   - title: "Readwise"
     url: /readwise/
   - title: "About"
     url: /about/
+  - title: "About draft"
+    url: /about-focus/
 
   

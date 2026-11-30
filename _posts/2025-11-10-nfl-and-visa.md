@@ -12,4 +12,4 @@ The NFL league office does not own the teams. Instead, the 32 individual team ow
 
 And “convinced” is the key word here. These banks were competing intensely for the same customers and merchants. For some of the larger banks, not joining could mean owning a bigger piece of a smaller pie, versus a smaller piece of a much larger future pie.
 
-Dee Hock was exceptional at persuasion and debate, appealing not just to logic but also to emotion. That’s a story for another day.
+Dee Hock was exceptional at persuasion and debate, appealing not just to logic but also to emotion, but that’s a story for another day.
