@@ -1,8 +1,10 @@
 ---
-title: "Thoughtfolio by Year"
+title: "Thoughtfolio"
 permalink: /posts/
 layout: posts
-author_profile: true
+author_profile: false
 show_title: false
-classes: section-index
+classes:
+  - section-index
+  - no-sidebar
 ---

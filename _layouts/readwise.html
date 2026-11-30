@@ -2,11 +2,43 @@
 layout: archive
 ---
 
-<div class="section-index-list">
-  <div class="section-index-group__items">
-    {% assign sorted_books = site.books | where_exp: "item", "item.hidden != true" | sort: 'date' | reverse %}
-    {% for book in sorted_books %}
-      {% include section-index-row.html title=book.title url=book.url meta=book.author %}
+<h1 class="readwise-intro__title">What I've read</h1>
+<div class="section-index-intro">
+  <p>Curated highlights and notes from the books.</p>
+</div>
+
+<div class="readwise-index">
+  {% assign sorted_books = site.books | where_exp: "item", "item.hidden != true" | sort: 'date' | reverse %}
+  {% assign cover_palette = "#89743f|#7b5a3d|#4a6671|#6a5344|#5e6a4a|#4a5568|#7a6248" | split: "|" %}
+  {% for book in sorted_books %}
+    {% assign cover_name = book.cover | default: book.title %}
+    {% assign cover_parts = cover_name | split: "|" %}
+    {% assign cover_chars = 1 %}
+    {% assign cover_lines = 0 %}
+    {% for part in cover_parts %}
+      {% assign cover_lines = cover_lines | plus: 1 %}
+      {% assign part_words = part | strip | split: " " %}
+      {% for word in part_words %}
+        {% assign word_chars = word | size %}
+        {% if word_chars > cover_chars %}
+          {% assign cover_chars = word_chars %}
+        {% endif %}
+      {% endfor %}
     {% endfor %}
-  </div>
+    {% assign palette_index = forloop.index0 | modulo: cover_palette.size %}
+    {% assign cover_color = book.cover_color | default: cover_palette[palette_index] %}
+    <article class="list__item book-row">
+      <a class="book-row__link" href="{{ book.url | relative_url }}">
+        <span class="book-cover" style="--cover: {{ cover_color }}; --chars: {{ cover_chars }}; --lines: {{ cover_lines }};">
+          <span class="book-cover__name">{% for part in cover_parts %}<span class="book-cover__line">{{ part | strip }}</span>{% endfor %}</span>
+        </span>
+        <span class="archive__item-body">
+          <h2 class="archive__item-title">{{ book.title }}</h2>
+          {% if book.author %}
+            <p class="archive__item-excerpt">{{ book.author }}</p>
+          {% endif %}
+        </span>
+      </a>
+    </article>
+  {% endfor %}
 </div>

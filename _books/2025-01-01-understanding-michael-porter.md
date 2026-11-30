@@ -3,6 +3,8 @@ title: "Understanding Michael Porter"
 author: "Joan Magretta"
 date: 2024-09-15
 collection: books
+cover: "Porter"
+cover_color: "#4a6671"
 ---
 
 Porter took a different path, creating what he calls "frameworks." In his own words:

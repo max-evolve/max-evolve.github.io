@@ -3,6 +3,8 @@ title: "Clear Thinking"
 author: "Shane Parish"
 date: 2025-01-15
 collection: books
+cover: "Clear Thinking"
+cover_color: "#89743f"
 ---
 
 ## **Creating Intentional Environments and Taking Responsibility**

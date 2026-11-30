@@ -5,7 +5,7 @@ toc: false
 toc_label: "Contents"
 ---
 
-## ⭐ Getting started into product
+## Getting started into product
 
 Note: This is a longer-term path that requires sustained discipline and not everyone will want to or should pursue what's listed here. This is meant to be an exhuastive set of resources and not targetted to your personal situation which you'll need to evaluate. These resources are not meant for securing a PM role but will improve certain skills which may indirectly help with the mindset. 
 
@@ -48,7 +48,7 @@ Check out this thread on the [difference between a good and a great PM](https://
 
 ## References
 
-### 📕 Books
+### Books
 
 Sharing some of my books [here](https://drive.google.com/drive/u/1/folders/11UR9sxdI7uNq5t8PEEi3rZRASKQfHUhX). My favourites from this list are:
 
@@ -74,7 +74,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 
 ![Screenshot 2023-08-22 at 11.06.53 PM.png](/assets/images/pm_books.png)
 
-### 📒 Blogs
+### Blogs
 
 - [Mind the Product](https://www.mindtheproduct.com/)
 - [Hacker Noon](https://hackernoon.com/tagged/product-management)
@@ -87,7 +87,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 - [Andrew Chen (ex- Growth, Uber) - Essays on network effects, growth hacking, and tech](https://andrewchen.co/)
 - [Brandon Chu (Shopify) - The Black Box of Product Management](https://blackboxofpm.com/)
 
-### 🔖 More resources (but don't kill yourself - pick and chose)
+### More resources (but don't kill yourself - pick and chose)
 
 - [Sachin Rekhi's Top Resources for PMs](https://www.sachinrekhi.com/top-resources-for-product-managers)
 - [The Ultimate Product Management Guide](https://www.learnpmwith.me/resources/)
@@ -105,7 +105,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 - [Shreyas Doshi: PM Mythbusting—The 7 Myths That Stymie PM Impact (and Careers)](https://www.youtube.com/watch?v=jLH9xaerIB0)
 - There are tons of videos and articles on product and entrepreneurship on the YC startup school page. One of my favs: [How to Measure Your Product: Customers, Product Market Fit, Talking to Users](https://www.ycombinator.com/library/8C-how-to-measure-your-product-sus-2018)
 
-### 📈 Growth
+### Growth
 
 1. [Alex Schultz (growth, FB): Growth](https://genius.com/Alex-schultz-lecture-6-growth-annotated)
 2. [Josh Elman – “The only metric that matters”](http://tech.genius.com/Josh-elman-the-only-metric-that-matters-annotated)
@@ -118,7 +118,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 9. [Douglas MacMillan – “Chasing Facebook’s Next Billion Users”](http://www.businessweek.com/articles/2012-07-25/chasing-facebooks-next-billion-users)
 10. [Danny Ferante – Growth Accounting & Triangle Heatmap Explanation](https://www.facebook.com/photo.php?v=3707283286197)
 
-### 🎨 Design
+### Design
 
 1. Check UX case studies from:
     - [25 UX Case Studies To Improve Your Product Skills](https://growth.design/case-studies/)
@@ -129,7 +129,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 4. Conversational Design by Erika Hall - it's about conversational design but it is also a pretty good starter for anybody learning to think about what a user's experience is actually like.
 5. Another handy web reference for any UX related fundamentals is [here](https://www.nngroup.com/articles/). This was founded by Don Norman too.
 6. Thinking Fast & Slow - Daniel Kaehman has a lot of UX design best practices rest on insights from this book. This is a lot to get through, so treat it as a reference book. Some really eye-opening research in there.
-7. Other notable books are Don't Make Me Think, Hooked, Emotional Design, Just Enough Research etc.
+7. Other notable books are Don't Make Me Think, Hooked, Emotional Design, Just Enough Research.
 
 
 

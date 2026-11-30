@@ -83,6 +83,7 @@ defaults:
       layout: single
       related: false
       author_profile: false
+      classes: no-sidebar
       show_date: true
       
       
@@ -95,6 +96,7 @@ defaults:
       layout: single
       related: false
       author_profile: false
+      classes: no-sidebar
       
 
         

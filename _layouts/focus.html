@@ -1,0 +1,41 @@
+---
+layout: default
+---
+
+<main id="focus-read" class="focus-read">
+  <div class="focus-read__dot" aria-hidden="true">
+    <svg viewBox="-16 -16 32 32" width="28" height="28" aria-hidden="true">
+      <path d="M0 -7.5C4.14 -7.5 7.5 -4.14 7.5 0C7.5 4.14 4.14 7.5 0 7.5C-4.14 7.5 -7.5 4.14 -7.5 0C-7.5 -4.14 -4.14 -7.5 0 -7.5Z"></path>
+      <g class="focus-read__wheels">
+        <path class="focus-read__cockpit" d="M148 18L174 15L194 30L176 40L154 36Z"></path>
+        <g class="focus-read__wheel">
+          <circle class="is-hub" r="12"></circle>
+          <circle class="is-cap" r="4.2"></circle>
+        </g>
+        <g class="focus-read__wheel">
+          <circle class="is-hub" r="11"></circle>
+          <circle class="is-cap" r="3.8"></circle>
+        </g>
+        <circle class="focus-read__helmet" cx="166" cy="28" r="5"></circle>
+      </g>
+    </svg>
+  </div>
+  <div class="focus-read__column">
+    <h1 class="focus-read__heading is-intro">
+      <span class="focus-read__title">
+        <span class="focus-read__word" style="--i: 0">A</span>
+        <span class="focus-read__word" style="--i: 1">little</span>
+        <span class="focus-read__word" style="--i: 2">about</span>
+        <span class="focus-read__name">
+          <span class="focus-read__word" style="--i: 3">me</span>
+        </span>
+      </span>
+    </h1>
+    <figure class="focus-read__photo">
+      <img src="{{ '/assets/images/mayank-linkedin.jpg' | relative_url }}" alt="Mayank Khera" width="694" height="745">
+    </figure>
+    {{ content }}
+  </div>
+</main>
+
+<script src="{{ '/assets/js/focus-read.js' | relative_url }}?v=f2k"></script>

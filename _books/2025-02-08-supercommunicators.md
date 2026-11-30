@@ -3,6 +3,8 @@ title: "Supercommunicators"
 author: "Charles Duhigg"
 date: 2025-02-08
 collection: books
+cover: "Super|communicators"
+cover_color: "#5e6a4a"
 ---
 
 Useful because they provide us with a framework for emotional connection: If you want to connect with someone, ask them what they are feeling, and then reveal your own emotions. If others describe a painful memory or a moment of joy, and we reveal our own disappointments or what makes us proud, it provides a chance to harness the neurochemicals that have evolved to help us feel closer. It creates an opportunity for emotional contagion.

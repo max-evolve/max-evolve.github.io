@@ -3,6 +3,8 @@ title: "The Charisma Myth"
 author: "Olivia Fox Cabane"
 date: 2025-02-11
 collection: books
+cover: "Charisma Myth"
+cover_color: "#6a5344"
 ---
 
 ## Charisma Demystified

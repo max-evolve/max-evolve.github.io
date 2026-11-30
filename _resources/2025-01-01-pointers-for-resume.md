@@ -1,5 +1,5 @@
 ---
-title: "Pointers for Resume"
+title: "Resume"
 permalink: /pointers-for-resume/
 ---
 
@@ -12,8 +12,7 @@ permalink: /pointers-for-resume/
     - **Scale**: impacting 1.5M+ daily customers
     - **Impact**: uplifting the booking completion rates from 80% to 92%
 
-- [Critical resume writing tips](/cv-writing-tips/)
-
+- Some more [tips](/cv-writing-tips/)..
 
 **Other considerations:**
 
