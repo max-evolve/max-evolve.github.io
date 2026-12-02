@@ -54,7 +54,7 @@
   }
 
   function measure() {
-    var line = window.innerHeight * 0.4;
+    var line = focusLine();
     var nearest = null;
     var nearestDist = Infinity;
     var measures = [];
@@ -88,7 +88,7 @@
 
   function secondInView() {
     if (!second) return false;
-    return second.getBoundingClientRect().top <= window.innerHeight * 0.62;
+    return second.getBoundingClientRect().top <= focusLine() + viewH() * 0.22;
   }
 
   var LOOP_RADIUS = 52;
@@ -127,10 +127,21 @@
     return (lo - 1 + (target - loopArc[lo - 1]) / span) / (loopArc.length - 1);
   }
 
-  function endingTrack(gutterX) {
+  function viewH() {
+    var vv = window.visualViewport;
+    return vv ? vv.height : window.innerHeight;
+  }
+
+  function focusLine() {
+    var vv = window.visualViewport;
+    if (!vv) return window.innerHeight * 0.4;
+    return vv.offsetTop + vv.height * 0.4;
+  }
+
+  function endingTrack(gutterX, loopScale) {
     var centerX = window.innerWidth / 2;
     var span = Math.max(centerX - gutterX, 1);
-    var loop = loopArc[loopArc.length - 1];
+    var loop = loopArc[loopArc.length - 1] * loopScale;
     var morphDist = span * 0.45;
     var driveDist = span - morphDist;
     var fadeDist = driveDist * 0.65;
@@ -148,23 +159,24 @@
   function exitT() {
     if (!last) return 0;
     var rect = last.getBoundingClientRect();
-    var start = window.innerHeight * 0.4 - rect.height / 2;
+    var start = focusLine() - rect.height / 2;
     var traveled = start - rect.top;
     if (traveled <= 0) return 0;
-    var maxScroll = Math.max(document.documentElement.scrollHeight - window.innerHeight, 0);
+    var view = document.documentElement.clientHeight || window.innerHeight;
+    var maxScroll = Math.max(document.documentElement.scrollHeight - view, 0);
     var room = maxScroll - (window.scrollY - traveled);
     if (room <= 1) return 1;
     return Math.min(traveled / room, 1);
   }
 
-  function endingPose(t, gutterX, lineY) {
-    var track = endingTrack(gutterX);
+  function endingPose(t, gutterX, lineY, loopScale) {
+    var track = endingTrack(gutterX, loopScale);
 
     if (t <= track.circleEnd) {
       var point = loopPoint(loopTurn(t / track.circleEnd));
       return {
-        x: gutterX + point.x,
-        y: lineY + point.y,
+        x: gutterX + point.x * loopScale,
+        y: lineY + point.y * loopScale,
         morph: 0,
         fade: 0
       };
@@ -282,15 +294,15 @@
       y += el.offsetTop;
       el = el.offsetParent;
     }
-    heading.style.minHeight = Math.max(window.innerHeight - y, 320) + "px";
+    heading.style.minHeight = Math.max(viewH() - y, 320) + "px";
     heading.style.paddingBottom = y + "px";
   }
 
   function paintCover() {
     if (!title || !heading) return;
-    var cover = Math.min(Math.max(window.scrollY / (window.innerHeight * 0.3), 0), 1);
+    var cover = Math.min(Math.max(window.scrollY / (viewH() * 0.3), 0), 1);
     title.style.setProperty("--cover", motion.matches ? "0" : cover.toFixed(3));
-    heading.classList.toggle("is-gone", !motion.matches && cover >= 0.98);
+    heading.classList.remove("is-gone");
   }
 
   function photoOffset() {
@@ -309,7 +321,7 @@
       photo.style.setProperty("--grow", "1");
       return;
     }
-    var distance = Math.max(photoOffset() - Math.max(24, window.innerHeight * 0.1), 1);
+    var distance = Math.max(photoOffset() - Math.max(24, viewH() * 0.1), 1);
     var grow = Math.min(Math.max(window.scrollY / distance, 0), 1);
     photo.style.setProperty("--grow", grow.toFixed(4));
   }
@@ -380,6 +392,19 @@
     if (Math.abs(scrollV) > 0.8) kickShape();
   }
 
+  function lane() {
+    var col = root.getBoundingClientRect();
+    var pad = parseFloat(window.getComputedStyle(root).paddingLeft) || 0;
+    var text = col.left + pad;
+    var outer = col.left - 28;
+    if (outer - LOOP_RADIUS >= 8 && outer + LOOP_RADIUS <= text - 12) {
+      return { x: outer, scale: 1 };
+    }
+    var x = Math.max(16, text * 0.42);
+    var room = Math.min(x - 8, text - x - 8);
+    return { x: x, scale: Math.max(0.34, Math.min(1, room / LOOP_RADIUS)) };
+  }
+
   function placeDot() {
     if (!dot) return;
 
@@ -387,11 +412,15 @@
     var dt = fadeStamp ? Math.min((now - fadeStamp) / 1000, 0.05) : 0.016;
     fadeStamp = now;
 
-    var col = root.getBoundingClientRect();
-    var x = col.left - 28;
-    var y = window.innerHeight * 0.4;
+    var spot = lane();
+    var x = spot.x;
+    var y = focusLine();
     var leaving = exitT();
-    var goal = x >= 8 && secondInView() ? 1 : 0;
+    var goal = secondInView() ? 1 : 0;
+    if (goal === 0 && window.scrollY <= 0) {
+      dotFade = 0;
+      fadeStamp = now;
+    }
     var ease = motion.matches ? 1 : 1 - Math.exp(-dt / 0.55);
     dotFade += (goal - dotFade) * ease;
     if (Math.abs(goal - dotFade) < 0.004) dotFade = goal;
@@ -403,7 +432,7 @@
     shapeLock = leaving > 0 && !motion.matches;
 
     if (shapeLock) {
-      var pose = endingPose(leaving, x, y);
+      var pose = endingPose(leaving, x, y, spot.scale);
       point = pose;
       tail = pose.fade;
       morph = pose.morph;
@@ -463,7 +492,7 @@
     window.setTimeout(function () {
       heading.classList.remove("is-intro");
       requestPaint();
-    }, 1700);
+    }, 1900);
   } else if (heading) {
     heading.classList.remove("is-intro");
   }
@@ -476,6 +505,14 @@
     sizeOpening();
     requestPaint();
   });
+
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener("resize", function () {
+      sizeOpening();
+      requestPaint();
+    });
+    window.visualViewport.addEventListener("scroll", requestPaint);
+  }
 
   if (typeof motion.addEventListener === "function") {
     motion.addEventListener("change", function () {

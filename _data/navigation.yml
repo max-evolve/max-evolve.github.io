@@ -7,7 +7,5 @@ main:
     url: /readwise/
   - title: "About"
     url: /about/
-  - title: "About draft"
-    url: /about-focus/
 
   

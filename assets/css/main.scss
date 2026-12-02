@@ -94,6 +94,47 @@ $fs-column: 928px;
   background: transparent;
 }
 
+.greedy-nav__more {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.greedy-nav__dots {
+  display: block;
+  font-family: $fs-sans;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1;
+}
+
+@media (max-width: 767px) {
+  .masthead .greedy-nav {
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .masthead .site-title {
+    flex: 1 0 100%;
+    margin: 0 0 0.15rem;
+  }
+
+  .masthead .visible-links {
+    flex: 0 1 auto;
+    justify-content: flex-start;
+    overflow: visible;
+  }
+
+  .masthead .visible-links a {
+    margin: 0 0.7rem 0 0;
+  }
+
+  .masthead .greedy-nav__toggle {
+    padding: 0.35rem 0.1rem 0.35rem 0.2rem;
+  }
+}
+
 .navicon,
 .navicon:before,
 .navicon:after {
@@ -830,6 +871,7 @@ body.section-index {
   z-index: 5;
   width: 28px;
   height: 28px;
+  overflow: visible;
   pointer-events: none;
   opacity: 0;
 
@@ -889,10 +931,6 @@ body.section-index {
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: -0.015em;
-
-  &.is-gone {
-    visibility: hidden;
-  }
 }
 
 .focus-read__title {
@@ -912,14 +950,17 @@ body.section-index {
 
 .focus-read__word {
   display: inline-block;
-  opacity: 0;
-  filter: blur(8px);
-  animation: focus-word-in 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-  animation-delay: calc(0.15s + var(--i) * 0.18s);
 
   & + & {
     margin-left: 0.28em;
   }
+}
+
+.focus-read__heading.is-intro .focus-read__word {
+  opacity: 0;
+  filter: blur(8px);
+  animation: focus-word-in 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: calc(0.15s + var(--i) * 0.18s);
 }
 
 @keyframes focus-word-in {
@@ -1011,12 +1052,14 @@ body.section-index {
   letter-spacing: -0.01em;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 860px) {
   .focus-read__column {
-    padding-left: 1.25rem;
-    padding-right: 1.25rem;
+    padding-left: 4.75rem;
+    padding-right: 1.1rem;
   }
+}
 
+@media (max-width: 600px) {
   .focus-read__heading {
     font-size: 1.3125rem;
   }
