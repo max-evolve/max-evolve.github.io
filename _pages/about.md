@@ -1,5 +1,6 @@
 ---
-permalink: /about/
+published: false
+permalink: /about-retired/
 title: "About"
 author_profile: false
 classes: no-sidebar

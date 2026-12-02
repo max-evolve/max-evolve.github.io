@@ -1,7 +1,7 @@
 ---
 layout: focus
-permalink: /about-focus/
-title: "About draft"
+permalink: /about/
+title: "About"
 classes:
   - focus-read
 author_profile: false
