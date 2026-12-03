@@ -286,23 +286,11 @@
     });
   }
 
-  function sizeOpening() {
-    if (!heading) return;
-    var y = 0;
-    var el = heading;
-    while (el) {
-      y += el.offsetTop;
-      el = el.offsetParent;
-    }
-    heading.style.minHeight = Math.max(viewH() - y, 320) + "px";
-    heading.style.paddingBottom = y + "px";
-  }
-
   function paintCover() {
     if (!title || !heading) return;
-    var cover = Math.min(Math.max(window.scrollY / (viewH() * 0.3), 0), 1);
+    var distance = Math.max(heading.offsetHeight * 0.55, 1);
+    var cover = Math.min(Math.max(window.scrollY / distance, 0), 1);
     title.style.setProperty("--cover", motion.matches ? "0" : cover.toFixed(3));
-    heading.classList.remove("is-gone");
   }
 
   function photoOffset() {
@@ -396,13 +384,12 @@
     var col = root.getBoundingClientRect();
     var pad = parseFloat(window.getComputedStyle(root).paddingLeft) || 0;
     var text = col.left + pad;
-    var outer = col.left - 28;
-    if (outer - LOOP_RADIUS >= 8 && outer + LOOP_RADIUS <= text - 12) {
-      return { x: outer, scale: 1 };
-    }
-    var x = Math.max(16, text * 0.42);
-    var room = Math.min(x - 8, text - x - 8);
-    return { x: x, scale: Math.max(0.34, Math.min(1, room / LOOP_RADIUS)) };
+    var beside = text - 26;
+    var room = Math.min(beside - 8, 16);
+    return {
+      x: beside,
+      scale: Math.max(0.42, Math.min(1, room / LOOP_RADIUS))
+    };
   }
 
   function placeDot() {
@@ -501,16 +488,9 @@
     sampleVelocity();
     requestPaint();
   }, { passive: true });
-  window.addEventListener("resize", function () {
-    sizeOpening();
-    requestPaint();
-  });
+  window.addEventListener("resize", requestPaint);
 
   if (window.visualViewport) {
-    window.visualViewport.addEventListener("resize", function () {
-      sizeOpening();
-      requestPaint();
-    });
     window.visualViewport.addEventListener("scroll", requestPaint);
   }
 
@@ -521,7 +501,6 @@
     });
   }
 
-  sizeOpening();
   prepareShapes();
   requestPaint();
 })();

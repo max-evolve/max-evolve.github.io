@@ -1,6 +1,6 @@
 ---
 permalink: /resource-head-page/
-title: " "
+title: "PM Guides"
 layout: resources
 author_profile: false
 show_title: false

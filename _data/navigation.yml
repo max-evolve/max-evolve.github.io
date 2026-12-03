@@ -1,11 +1,13 @@
 main:
   - title: "Thoughtfolio"
     url: /
-  - title: "Resources"
+  - title: "Product Craft"
+    url: /product-craft/
+  - title: "PM Guides"
     url: /resource-head-page/
   - title: "Readwise"
     url: /readwise/
-  - title: "About"
+  - title: "About Me"
     url: /about/
 
   

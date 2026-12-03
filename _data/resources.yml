@@ -36,13 +36,3 @@ sections:
         - title: "Communication"
           url: /tips-communication-interviews/
           summary: How to structure the conversation.
-
-  - title: Sharpening your craft
-    intro: Notes for the work itself — how to level up, how to think about a product, and how to measure it.
-    items:
-      - title: "Template for levelling up"
-        url: /template-for-levelling-up/
-      - title: "Hone your product thinking"
-        url: /hone-product-thinking/
-      - title: "Metric measurement - AARRR framework"
-        url: /metric-measurement-aarrr-framework/
