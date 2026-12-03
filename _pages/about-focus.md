@@ -1,7 +1,7 @@
 ---
 layout: focus
 permalink: /about/
-title: "About"
+title: "About Me"
 classes:
   - focus-read
 author_profile: false

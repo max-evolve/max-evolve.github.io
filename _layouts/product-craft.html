@@ -1,0 +1,23 @@
+---
+layout: archive
+---
+
+<div class="craft-index">
+  <h1 class="craft-index__title">{{ page.title }}</h1>
+  {% if site.data.product-craft.intro %}
+    <p class="craft-index__intro">{{ site.data.product-craft.intro }}</p>
+  {% endif %}
+  <ul class="craft-index__list">
+    {% for item in site.data.product-craft.items %}
+      <li>
+        <a class="craft-row" href="{{ item.url | relative_url }}">
+          <span class="craft-row__body">
+            <span class="craft-row__title">{{ item.title }}</span>
+            {% if item.summary %}<span class="craft-row__summary">{{ item.summary }}</span>{% endif %}
+          </span>
+          <span class="craft-row__read">Read <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</div>

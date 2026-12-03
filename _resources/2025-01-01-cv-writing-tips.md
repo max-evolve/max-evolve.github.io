@@ -34,19 +34,3 @@ permalink: /cv-writing-tips/
 8. You can also list additional skills/experiences or professional training(s) you think are relevant at the end. If your role requires industry-specific qualifications (such as an accounting or finance qualification) add them here or in your personal statement.  
 <br>
 
-## Things to avoid
-
-**Typos and grammatical errors**  
-As attention to detail will be desired for most roles, double/triple check your CV for any typos or formatting inconsistencies.
-
-**Lying on your CV**  
-Lies on your CV might be revealed throughout the interview process or reference checks and might lead employers to automatically remove you from a process. It's best to be honest.
-
-**Not including metrics**  
-Metrics are an easy, clear way for people to see what you've accomplished.
-
-**Long paragraphs or texts**  
-Recruiters spend an average of 7 seconds reviewing CVs and don't have time to read long paragraphs. Succinct bullet points are better to avoid your points being lost.
-
-**A CV that's too lengthy**  
-For more tenured professionals or those with more work or academic history, we understand you might want a longer CV, but two pages is a common recommendation for most professionals. Include the main points and you can elaborate on details should you receive an interview.
