@@ -62,6 +62,10 @@
     nodes.forEach(function (el) {
       var rect = el.getBoundingClientRect();
       var mid = rect.top + rect.height / 2;
+      if (el.tagName === "P") {
+        var lh = parseFloat(window.getComputedStyle(el).lineHeight) || rect.height;
+        mid = rect.top + lh / 2;
+      }
       var dist = Math.abs(mid - line);
       if (dist < nearestDist) {
         nearestDist = dist;

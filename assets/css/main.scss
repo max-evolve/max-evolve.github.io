@@ -115,8 +115,24 @@ $fs-column: 928px;
 .masthead .greedy-nav a {
   color: $fs-body;
 
+  &:visited {
+    color: $fs-body;
+  }
+
   &:hover {
     color: $fs-link;
+  }
+}
+
+.masthead__menu > a.site-title {
+  color: $fs-body;
+
+  &:link,
+  &:visited,
+  &:hover,
+  &:active,
+  &:focus {
+    color: $fs-body;
   }
 }
 
@@ -1305,6 +1321,55 @@ body.section-index {
 
   .focus-read__column > h2 {
     font-size: 0.875rem;
+  }
+}
+
+/* Phone About page: photo reaches 20px from both screen edges,
+   the text starts 32px in from the photo's left, and the dot
+   sits in that gutter, lined up with the photo. */
+@media (max-width: 719px) {
+  .focus-read__dot {
+    width: 25.6px;
+    height: 25.6px;
+  }
+
+  .focus-read__column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding-left: 52px;
+    padding-right: 20px;
+  }
+
+  .focus-read__heading {
+    flex: none;
+  }
+
+  .focus-read__photo {
+    width: calc(100% + 32px);
+    max-width: none;
+    align-self: flex-start;
+    margin: 0 0 36px -32px;
+  }
+
+  .focus-read__photo img {
+    border-radius: 16px;
+  }
+
+  .focus-read__column > p {
+    margin: 0;
+    font-size: 21px;
+    line-height: 29.4px;
+  }
+
+  .focus-read__column > h2 {
+    margin: 48px 0 0;
+    font-size: 15px;
+    line-height: 16px;
+  }
+
+  .focus-read__column > h2 + p {
+    margin-top: -12px;
   }
 }
 
