@@ -3,7 +3,7 @@ title: "AB Test Question Guide"
 permalink: /ab-test-question-guide/
 ---
 
-# **How to Answer A/B Test Product Management Questions**
+## **How to Answer A/B Test Product Management Questions**
 
 A/B tests are one of the core tools a product manager can employ for understanding user behavior. In fact, at many large tech companies, product managers are heavily involved with experimentation as a means to validate their product decisions. This is why A/B testing-related questions are often asked in a product management interview. For example:
 
@@ -14,11 +14,11 @@ Of course, there are [simple structures to ace any PM interview](https://hackern
 
 ![](https://image.ibb.co/h50eg8/1_Zl0z_Yr_Zatk_Gil1p_IAus_X2_A.png)
 
-## **1. Hypothesis**
+### **1. Hypothesis**
 
 First, for any A/B experiment you propose, tell your interviewer what your hypothesis is. What are you actually even testing here? For example, perhaps you believe that by increasing the size of a button, it will increase the clickthrough rate (CTR).
 
-## **2. Methodology**
+### **2. Methodology**
 
 Now that we have a hypothesis, what exactly are we going to engineer differently to test this hypothesis? For instance, let's run two cohorts of users. In the first cohort, the users will be our control, and will see exactly the same experience as present. In the second cohort, the users will see a button that is increased in area by 50%.
 
@@ -27,7 +27,7 @@ It's important to be precise here. The interviewer needs to understand what exac
 > Don't forget to add a control to your experiments — without a control, it's impossible to actually gain useful insights from the data.
 > 
 
-## **3. Metrics**
+### **3. Metrics**
 
 Great, now we have an experimental setup. Next, you need to tell your interviewer what metrics you'll be actually concerned with. What metrics will actually convey useful insights to your product and engineering teams?
 
@@ -41,7 +41,7 @@ In the button example, you'll obviously want to be tracking CTR, but there are a
 
 To answer these questions, you'll need to understand the goals of the experiment and anticipate potential pitfalls from launching the proposed redesign.
 
-## **4. Impact**
+### **4. Impact**
 
 At the end of a day, running an experiment just tells us information. Tell your interviewer how this information will actually be useful. What metrics will you use to make an informed decision about whether or not to launch the proposed feature?
 
@@ -49,13 +49,13 @@ Perhaps you want to ensure that CTR increases with the redesign. Or perhaps the 
 
 Ultimately, the answer to this question depends on the specific feature and the goal of the redesign. Here is a great opportunity to relate your answer to the overall vision and goals of the company.
 
-## **5. Tradeoff**
+### **5. Tradeoff**
 
 Lastly, every proposed redesign or feature has some sort of tradeoff. What are some potential pitfalls to launching your proposed feature that might not be evident via a purely data-based analysis?
 
 For example, perhaps, by making the button larger, you'll increase the CTR on that button in question at the expense of other elements on the page. Some other great examples of points to make in typical A/B interview questions are qualities like "meaningful interactions" and user delight. These are not easily captured via metrics, and therefore are often missed in an overly quantitative mindset.
 
-# Example**: Improve Google's Homepage**
+## Example: Improve Google's Homepage
 
 ### **What A/B Tests Would You Run on Google's Mobile Homepage to increase search traffic?**
 

@@ -2,7 +2,7 @@
 title: "Self Driving Cars Mapping"
 permalink: /self-driving-cars-mapping/
 ---
-# How many self-driving cars does it take to map the entire continental U.S. in one year?
+## How many self-driving cars does it take to map the entire continental U.S. in one year?
 
 You're a Google Maps PM, and the Maps team is just about to launch our new series of Google Street View **self-driving cars**. These Street View cars take panoramic images as they drive along the road, and are completely self-automated — no human needs to be inside! We need to re-map the entire continental US, since our Street View data is now sorely outdated. How many of our new self-driving Street View cars should we purchase to re-map the entire continental US in one year?
 

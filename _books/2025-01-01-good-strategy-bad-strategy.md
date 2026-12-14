@@ -11,7 +11,7 @@ The key insight from this book is that we can all learn how to become good strat
 
 ---
 
-### **Chapter 1 of 9**
+**Chapter 1 of 9**
 
 ## Don't confuse strategy with ambitious goal-setting, visions, or slogans
 
@@ -25,7 +25,7 @@ This is usually made obvious by an absence of clear, simple words. In these case
 
 By taking the fluff and unraveling it into simple, meaningful language for the layman, we quickly discover that their fundamental strategy for banking would simply be a bank. What's missing in both these business examples is a plan of action. Essentially, if you have no plan of action, then you don't have strategy.
 
-### **Chapter 2 of 9**
+**Chapter 2 of 9**
 
 ## **Every good strategy has the same foundation: a diagnosis, a guiding policy and a set of coherent actions.**
 
@@ -39,7 +39,7 @@ When they acquired Volvo, Jaguar, Land Rover, and Aston Martin, their new guidin
 
 ---
 
-### **Chapter 3 of 9**
+**Chapter 3 of 9**
 
 ## **A good strategy demands that you make a choice to move in one specific direction.**
 
@@ -55,7 +55,7 @@ And a good thing, too. By 1992, Intel was the world's largest manufacturer of se
 
 ---
 
-### **Chapter 4 of 9**
+**Chapter 4 of 9**
 
 ## **In order to profit from your strategy, you need to ensure that it gives you leverage over your rivals.**
 
@@ -69,7 +69,7 @@ To accomplish this, they created a strategy around this point. The average 7-Ele
 
 ---
 
-### **Chapter 5 of 9**
+**Chapter 5 of 9**
 
 ## **Find the right balance of resources and actions to fit your specific situation.**
 
@@ -83,7 +83,7 @@ Thus, his strategy won him a decisive victory in spite of the odds against him. 
 
 ---
 
-### **Chapter 6 of 9**
+**Chapter 6 of 9**
 
 ## **You can use the dynamics of changing business circumstances to gain the high ground in a market.**
 
@@ -97,7 +97,7 @@ This made it difficult for newer companies to challenge the Goliaths of the indu
 
 ---
 
-### **Chapter 7 of 9**
+**Chapter 7 of 9**
 
 ## **A good strategy maximizes your competitive advantage by limiting your rivals' opportunities and maximizing your resources.**
 
@@ -111,7 +111,7 @@ They then started selling their pomegranate juice as a fresh fruit drink, emphas
 
 ---
 
-### **Chapter 8 of 9**
+**Chapter 8 of 9**
 
 ## **Approach strategy like a science: form a strategic hypothesis to test and then refine your ideas.**
 
@@ -125,7 +125,7 @@ His company then purchased Starbucks retail and trademark in 1987 and by 2001 br
 
 ---
 
-### **Chapter 9 of 9**
+**Chapter 9 of 9**
 
 ## **Avoid fatal mistakes by looking at your situation from an outside perspective and learning from others' past failures.**
 

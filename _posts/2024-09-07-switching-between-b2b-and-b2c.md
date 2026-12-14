@@ -12,7 +12,7 @@ The fundamentals still held. Good discovery, clear prioritisation, tight feedbac
 
 ---
 
-# **Economics**
+## **Economics**
 
 ### **The product is shaped by the business model**
 
@@ -24,7 +24,7 @@ You cannot afford bespoke onboarding. The product has to carry the full weight o
 
 ---
 
-# **Discovery**
+## **Discovery**
 
 ### **The hardest part is finding the real problem**
 
@@ -40,7 +40,7 @@ The PM implication is that discovery in B2B requires two separate tracks: one fo
 
 ---
 
-# **Prioritisation**
+## **Prioritisation**
 
 ### **Every roadmap is a series of trade-offs**
 
@@ -52,7 +52,7 @@ Your role as a PM is not to resist these requests. It is to make the trade-offs 
 
 ---
 
-# **Launch**
+## **Launch**
 
 ### **Shipping the feature is only half the job**
 

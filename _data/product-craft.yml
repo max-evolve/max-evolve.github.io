@@ -1,4 +1,4 @@
-intro: Notes from the work itself.
+intro: Practical ideas and tools to help you sharpen your product thinking.
 items:
   - title: Template for levelling up
     url: /template-for-levelling-up/
@@ -11,7 +11,7 @@ items:
     summary: What to measure at each stage of the funnel, and what the number leaves out.
 sections:
   - title: Breaking Into Product
-    intro: Trying to make the switch? These links are for you — my story and everything to help you get that foot in the door.
+    intro: A practical guide to entering product, with lessons from my own career change.
     cards:
       items:
         - title: "Data to Product Transition"
@@ -23,21 +23,21 @@ sections:
   - title: Product Manager Interviews
     intro: Interviewing for PM roles is a skill in itself. Master the frameworks, stories, and structure needed to stand out across all interview types.
     cards:
-      intro: "Start with **[Mastering PM interviews](/mastering-pm-interviews/)**, then pick a type."
+      intro: "Start with **[Mastering PM interviews](/mastering-pm-interviews/)**, then pick a post."
       items:
         - title: "Resume"
           url: /pointers-for-resume/
           summary: One page, built for the role.
-        - title: "Product sense / design"
+        - title: "Product Sense"
           url: /product-sense-design-questions/
           summary: Frameworks and sample answers.
-        - title: "Product execution"
+        - title: "Product Execution"
           url: /product-execution-questions/
-          summary: Metrics and root-cause drops.
+          summary: Set a goal and root-cause analysis.
         - title: "A/B test"
           url: /ab-test-question-guide/
           summary: Design and read an experiment.
-        - title: "Product strategy"
+        - title: "Product Strategy"
           url: /product-strategy/
           summary: Market, moat and tradeoffs.
         - title: "Estimation"
@@ -45,7 +45,7 @@ sections:
           summary: Structure and sanity checks.
         - title: "Behavioural"
           url: /behavioural-questions/
-          summary: Stories that land.
+          summary: Tell stories that engage.
         - title: "Communication"
           url: /tips-communication-interviews/
           summary: How to structure the conversation.
