@@ -1,10 +1,8 @@
 ---
-title: "Data to Product Transition"
+title: "My transition from a data guy to a product guy"
 permalink: /data-to-product-transition/
 date: 2021-01-17
 ---
-# My transition from a data guy to a product guy
-
 I worked at a consulting firm for about 3 years, helping clients formulate operational / business strategy by churning insights looking at their data. In short, presenting some cool visuals and insights on a fancy deck revolving around - sales teams restructuring and sizing, models for incentive compensation and so on. You get the gist. Even though India was an offshore office, I got numerous opportunities to be directly involved in discussions with the clients. However, one thing that I consistently missed in such consulting engagements was the visibility on the impact. Did the client even make use of those recommendations or did the deck just get lost in the pile with the others? Did they derive an actual business value from this? If not, where did our assumptions go wrong?
 
 For me, knowing the true impact of my work to the business goes a long way to derive a sense of fulfillment. That's where I decided to switch to an in-house analytics team and I joined Gojek. Soon enough, working on a couple of intiaitves gave me that sense of fulfillment. Working on algorithms to auto-detect restaurant operational times and targetting our customers with personalised discounts had a direct impact on our business and revenues. Meanwhile, I got introduced to the product domain - lean product principles, agile and scrum methodologies, worked with engineers and started developing an interest in product development.
@@ -19,4 +17,4 @@ I researched about the role and [what it entails](https://www.youtube.com/watch?
 
 Thanks to Gojek's fluid culture and my manager, I started picking up these projects on the side while still contributing as a product analyst half-time. It's been an amazing journey and hustle so far. Extremely grateful to everyone who helped me in this journey. Looking forward to some impactful work in the years to come!
 
-For folks interested to venture into the product world, check this [PM Starter Kit](2025-01-01-pm-starter-kit.md)
+For folks interested to venture into the product world, check this [PM Starter Kit](/pm-starter-kit/)

@@ -16,12 +16,6 @@
           {{ site.masthead_title | default: site.title | escape_once | strip }}
         </a>
         <ul class="visible-links">
-          {% assign in_craft = false %}
-          {% for item in site.data.product-craft.items %}
-            {% if item.url == page.url %}
-              {% assign in_craft = true %}
-            {% endif %}
-          {% endfor %}
           {%- for link in site.data.navigation.main -%}
             {% assign current = false %}
             {% if link.url == page.url %}
@@ -31,15 +25,9 @@
                 {% assign current = true %}
               {% endif %}
             {% elsif link.url == "/product-craft/" %}
-              {% if in_craft %}
+              {% if page.collection == "resources" or page.path contains "_resources/" %}
                 {% assign current = true %}
               {% endif %}
-            {% elsif link.url == "/product-craft/#guides" %}
-              {% unless in_craft or page.url == "/product-craft/" %}
-                {% if page.collection == "resources" or page.path contains "_resources/" %}
-                  {% assign current = true %}
-                {% endif %}
-              {% endunless %}
             {% elsif link.url == "/readwise/" %}
               {% if page.collection == "books" or page.path contains "_books/" %}
                 {% assign current = true %}

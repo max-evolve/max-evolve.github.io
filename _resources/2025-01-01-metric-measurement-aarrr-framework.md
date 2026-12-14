@@ -3,7 +3,7 @@ title: "Metric Measurement - AARRR Framework"
 permalink: /metric-measurement-aarrr-framework/
 ---
 
-![](Screenshot_2021-07-20_at_1.45.16_PM.png)
+![](/assets/images/Screenshot_2021-07-20_at_1.45.16_PM.png)
 
 1. **Acquisition** 
     Acquisition refers to all of the channels you use to introduce people to your product. This could include:

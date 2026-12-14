@@ -486,14 +486,6 @@ body.section-index {
     }
   }
 
-  .section-index-group {
-    margin-bottom: 1.75rem;
-
-    &:last-child {
-      margin-bottom: 0;
-    }
-  }
-
   .section-index-group__label {
     margin: 0 0 0.35rem;
     padding: 0;
@@ -505,88 +497,6 @@ body.section-index {
     letter-spacing: 0.02em;
   }
 
-  .section-index-group__items {
-    border-top: 0;
-  }
-
-  .section-index-row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1.5rem;
-    margin: 0 0 3rem;
-    padding: 0;
-    border-bottom: 0;
-  }
-
-  .section-index-row--nested,
-  .section-index-row--deep {
-    margin: 0 0 0.5rem;
-  }
-
-  .section-index-row--nested + .section-index-row:not(.section-index-row--nested):not(.section-index-row--deep),
-  .section-index-row--deep + .section-index-row:not(.section-index-row--nested):not(.section-index-row--deep) {
-    margin-top: 2.5rem;
-  }
-
-  .section-index-row--nested {
-    padding-left: 1.25rem;
-
-    .section-index-row__title {
-      font-size: 0.9375rem;
-      font-weight: 500;
-
-      a {
-        color: #444444 !important;
-      }
-    }
-  }
-
-  .section-index-row--deep {
-    padding-left: 2.5rem;
-
-    .section-index-row__title {
-      font-size: 0.875rem;
-      font-weight: 400;
-
-      a {
-        color: #666666 !important;
-      }
-    }
-  }
-
-  .section-index-row__title {
-    margin: 0;
-    padding: 0;
-    border: 0;
-    font-family: $fs-sans;
-    font-size: 1rem;
-    font-weight: 600;
-    line-height: 1.35;
-    flex: 1;
-    min-width: 0;
-
-    a {
-      color: $fs-body !important;
-      text-decoration: none;
-      border-bottom: none;
-
-      &:hover {
-        color: $fs-link !important;
-      }
-    }
-  }
-
-  .section-index-row__meta {
-    font-family: $fs-sans;
-    font-size: 0.875rem;
-    font-weight: 400;
-    color: $fs-stone;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-
-  /* Resources index — one notice per section, titles in a ruled list */
   .resources-index {
     .section-index-group__label {
       margin: 0 0 0.4rem;
@@ -604,34 +514,6 @@ body.section-index {
       font-size: 1rem;
       line-height: 1.6;
       color: $fs-stone;
-    }
-
-    .section-index-row,
-    .section-index-row--nested,
-    .section-index-row--deep {
-      margin: 0;
-      padding: 0;
-      border-top: 1px solid rgba($fs-body, 0.12);
-    }
-
-    .section-index-row__title,
-    .section-index-row--nested .section-index-row__title,
-    .section-index-row--deep .section-index-row__title {
-      font-size: 1.0625rem;
-      font-weight: 600;
-      line-height: 1.35;
-
-      a {
-        display: block;
-        padding: 0.7rem 0;
-        color: $fs-body !important;
-        text-decoration: none;
-        border-bottom: 0;
-
-        &:hover {
-          color: $fs-link !important;
-        }
-      }
     }
   }
 }
