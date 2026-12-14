@@ -1,11 +1,14 @@
 sections:
   - title: Breaking Into Product
     intro: Trying to make the switch? These links are for you — my story and everything to help you get that foot in the door.
-    items:
-      - title: "My transition from a data guy to a product guy"
-        url: /data-to-product-transition/
-      - title: "PM Starter Kit"
-        url: /pm-starter-kit/
+    cards:
+      items:
+        - title: "Data to Product Transition"
+          url: /data-to-product-transition/
+          summary: From data work into a product role.
+        - title: "PM starter Kit"
+          url: /pm-starter-kit/
+          summary: A longer path for the skills worth building.
 
   - title: Product Manager Interviews
     intro: Interviewing for PM roles is a skill in itself. Master the frameworks, stories, and structure needed to stand out across all interview types.

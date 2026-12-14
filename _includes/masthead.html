@@ -34,8 +34,8 @@
               {% if in_craft %}
                 {% assign current = true %}
               {% endif %}
-            {% elsif link.url == "/resource-head-page/" %}
-              {% unless in_craft %}
+            {% elsif link.url == "/product-craft/#guides" %}
+              {% unless in_craft or page.url == "/product-craft/" %}
                 {% if page.collection == "resources" or page.path contains "_resources/" %}
                   {% assign current = true %}
                 {% endif %}
