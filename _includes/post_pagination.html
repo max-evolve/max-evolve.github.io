@@ -1,18 +1,47 @@
 {% assign locale = include.locale | default: site.locale %}
-{% if page.previous or page.next %}
+
+{% case page.collection %}
+  {% when "posts" %}
+    {% assign series = site.posts %}
+  {% when "books" %}
+    {% assign series = site.books %}
+  {% when "resources" %}
+    {% assign series = site.resources %}
+{% endcase %}
+
+{% if series %}
+  {% assign adjacent_prev = nil %}
+  {% assign adjacent_next = nil %}
+  {% assign passed_current = false %}
+  {% for doc in series %}
+    {% if doc.url == page.url %}
+      {% assign passed_current = true %}
+    {% elsif doc.hidden != true %}
+      {% if passed_current %}
+        {% unless adjacent_next %}
+          {% assign adjacent_next = doc %}
+        {% endunless %}
+      {% else %}
+        {% assign adjacent_prev = doc %}
+      {% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if adjacent_prev or adjacent_next %}
   <nav class="post-adjacent" aria-label="Post navigation">
-    {% if page.previous %}
-      {% assign prev_title = page.previous.title | markdownify | strip_html | strip %}
+    {% if adjacent_prev %}
+      {% assign prev_title = adjacent_prev.title | markdownify | strip_html | strip %}
       <div class="post-adjacent__item post-adjacent__item--prev">
         <p class="post-adjacent__label">{{ site.data.ui-text[locale].pagination_previous | default: "Previous" }}</p>
-        <a href="{{ page.previous.url | relative_url }}" class="post-adjacent__link" rel="prev">{{ prev_title }}</a>
+        <a href="{{ adjacent_prev.url | relative_url }}" class="post-adjacent__link" rel="prev">{{ prev_title }}</a>
       </div>
     {% endif %}
-    {% if page.next %}
-      {% assign next_title = page.next.title | markdownify | strip_html | strip %}
+    {% if adjacent_next %}
+      {% assign next_title = adjacent_next.title | markdownify | strip_html | strip %}
       <div class="post-adjacent__item post-adjacent__item--next">
         <p class="post-adjacent__label">Read Next</p>
-        <a href="{{ page.next.url | relative_url }}" class="post-adjacent__link" rel="next">{{ next_title }}</a>
+        <a href="{{ adjacent_next.url | relative_url }}" class="post-adjacent__link" rel="next">{{ next_title }}</a>
       </div>
     {% endif %}
   </nav>

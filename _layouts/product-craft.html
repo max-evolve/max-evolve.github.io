@@ -19,5 +19,31 @@ layout: archive
         </a>
       </li>
     {% endfor %}
-  </ul>
+    </ul>
+</div>
+
+<div id="guides" class="section-index-list resources-index craft-guides">
+  {% for section in site.data.resources.sections %}
+    <section class="notice resources-section">
+      <h2 class="section-index-group__label">{{ section.title }}</h2>
+      {% if section.intro %}
+        <p class="resources-section__intro">{{ section.intro }}</p>
+      {% endif %}
+      {% if section.cards %}
+        <div class="interview-questions">
+          {% if section.cards.intro %}
+            <div class="interview-questions__intro">{{ section.cards.intro | markdownify }}</div>
+          {% endif %}
+          <div class="interview-questions__grid{% if section.cards.items.size == 2 %} interview-questions__grid--two{% endif %}">
+            {% for item in section.cards.items %}
+              <a class="interview-card" href="{{ item.url | relative_url }}">
+                <span class="interview-card__title">{{ item.title }}</span>
+                <span class="interview-card__summary">{{ item.summary }}</span>
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    </section>
+  {% endfor %}
 </div>

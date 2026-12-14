@@ -1,5 +1,5 @@
 ---
-title: "What is Developer Experience?"
+title: "DX is the moat"
 permalink: /what-is-developer-experience/
 date: 2024-06-22
 ---

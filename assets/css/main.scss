@@ -802,10 +802,19 @@ body.section-index {
   gap: 0.85rem;
 }
 
+.interview-questions__grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 @media (max-width: 700px) {
-  .interview-questions__grid {
+  .interview-questions__grid,
+  .interview-questions__grid--two {
     grid-template-columns: 1fr;
   }
+}
+
+.craft-guides {
+  margin-top: 3.5rem;
 }
 
 .interview-card {
