@@ -8,7 +8,7 @@ The best PMs I know are early adopters of the latest products. They try dozens o
 - Every week, try at least one new product, feature, or service and think deeply about it. Share your thoughts on it with your friends. This way you will create a portfolio of product deconstructs.
 - Every week, have at least one conversation or reflection about how a specific product decision impacts its intended audience.
 
-# What is deconstruction?
+## What is deconstruction?
 
 Deconstruction involves critical thinking and answer some questions with regards to the product! 
 
@@ -19,7 +19,7 @@ Deconstruction involves critical thinking and answer some questions with regards
 
 Do this for every product that you use and dig deeper into specific flows that you may not have discovered before? Create a portfolio of all your deconstructs. 
 
-# Exercises to build a better product intuition
+## Exercises to build a better product intuition
 
 ### **Exercise 1**
 

@@ -158,7 +158,7 @@ cover_color: "#6a5344"
 - Link confident, triumphant feelings to that particular environment.
 - Use visualization even when you know your speech extremely well.
 
-# Exercises
+## Exercises
 
 **Getting Satisfaction**
 

@@ -10,7 +10,7 @@ permalink: /cv-writing-tips/
 2. Your CV should be a snapshot of who you are and what you have done
     1. Avoid lengthy text and paragraphs - if you move through to the interview stage that is where you build upon/can share your experience.
 3. Use metrics and power action verbs
-    1. Rather than just outlining what your responsibility was, make sure to include what you actually accomplished and the impact you had (more details on this later)Don't forget to include your contact details!
+    1. Rather than just outlining what your responsibility was, make sure to include what you actually accomplished and the impact you had (more details on this later). Don't forget to include your contact details!
     2. Recruiters typically read CVs quickly, so it's important your details are clear and at the top of your CV.
 4. Address a gap in employment history
     1. Many of us will have had a gap in our employment history, eg. a career break, personal travel, charity work, personal development etc, and it should be included in your CV
