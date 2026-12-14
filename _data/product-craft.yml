@@ -9,3 +9,43 @@ items:
   - title: "Metric measurement: AARRR framework"
     url: /metric-measurement-aarrr-framework/
     summary: What to measure at each stage of the funnel, and what the number leaves out.
+sections:
+  - title: Breaking Into Product
+    intro: Trying to make the switch? These links are for you — my story and everything to help you get that foot in the door.
+    cards:
+      items:
+        - title: "Data to Product Transition"
+          url: /data-to-product-transition/
+          summary: From data work into a product role.
+        - title: "PM starter Kit"
+          url: /pm-starter-kit/
+          summary: A longer path for the skills worth building.
+  - title: Product Manager Interviews
+    intro: Interviewing for PM roles is a skill in itself. Master the frameworks, stories, and structure needed to stand out across all interview types.
+    cards:
+      intro: "Start with **[Mastering PM interviews](/mastering-pm-interviews/)**, then pick a type."
+      items:
+        - title: "Resume"
+          url: /pointers-for-resume/
+          summary: One page, built for the role.
+        - title: "Product sense / design"
+          url: /product-sense-design-questions/
+          summary: Frameworks and sample answers.
+        - title: "Product execution"
+          url: /product-execution-questions/
+          summary: Metrics and root-cause drops.
+        - title: "A/B test"
+          url: /ab-test-question-guide/
+          summary: Design and read an experiment.
+        - title: "Product strategy"
+          url: /product-strategy/
+          summary: Market, moat and tradeoffs.
+        - title: "Estimation"
+          url: /estimation-questions/
+          summary: Structure and sanity checks.
+        - title: "Behavioural"
+          url: /behavioural-questions/
+          summary: Stories that land.
+        - title: "Communication"
+          url: /tips-communication-interviews/
+          summary: How to structure the conversation.

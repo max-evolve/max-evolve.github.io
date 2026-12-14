@@ -40,7 +40,7 @@ And then each of those can be broken down further as the next step.
 
 ### **Here's a list of more estimation PM interview questions to practice. Try to test yourself**
 
-* [How many self-driving cars does it take to map the entire continental U.S. in one year?](How%20many%20self-driving%20cars%20does%20it%20take%20to%20map%20the%20f9e3e58bf6024eac843e947db2ef5211.md)
+* [How many self-driving cars does it take to map the entire continental U.S. in one year?](/self-driving-cars-mapping/)
 
 - Estimate the revenue of AirBnB
 - How many ping-pong balls fit in a helicopter?

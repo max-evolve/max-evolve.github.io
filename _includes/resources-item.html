@@ -1,6 +1,0 @@
-{% assign linked = site.resources | where: "url", include.item.url | first %}
-{% assign link_title = linked.title | default: include.item.title %}
-{% include section-index-row.html title=link_title url=include.item.url %}
-{% for child in include.item.children %}
-  {% include resources-item.html item=child %}
-{% endfor %}
