@@ -11,16 +11,15 @@ layout: archive
     {% for item in site.data.product-craft.items %}
       <li>
         <a class="craft-row" href="{{ item.url | relative_url }}">
-          <span class="craft-row__body">
-            <span class="craft-row__title">{{ item.title }}</span>
-            {% if item.summary %}<span class="craft-row__summary">{{ item.summary }}</span>{% endif %}
-          </span>
+          <span class="craft-row__title">{{ item.title }}</span>
           <span class="craft-row__read">Read <span aria-hidden="true">→</span></span>
         </a>
       </li>
     {% endfor %}
-    </ul>
+  </ul>
+  <nav class="craft-index__pager" hidden aria-label="Article pages"></nav>
 </div>
+<script src="{{ '/assets/js/craft-index.js' | relative_url }}?v=1"></script>
 
 <div id="guides" class="section-index-list resources-index craft-guides">
   {% for section in site.data.product-craft.sections %}

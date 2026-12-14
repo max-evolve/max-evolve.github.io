@@ -1,3 +1,7 @@
+---
+published: false
+---
+
 # Design Audit: mayankkhera.com
 
 **Date:** January 17, 2025  
