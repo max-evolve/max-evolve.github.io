@@ -21,7 +21,7 @@
             {% if link.url == page.url %}
               {% assign current = true %}
             {% elsif link.url == "/" %}
-              {% if page.url == "/posts/" or page.path contains "_posts/" %}
+              {% if page.path contains "_posts/" %}
                 {% assign current = true %}
               {% endif %}
             {% elsif link.url == "/product-craft/" %}

@@ -2,33 +2,56 @@
 
 {% case page.collection %}
   {% when "posts" %}
-    {% assign series = site.posts %}
+    {% assign series = site.posts | where_exp: "item", "item.hidden != true" %}
   {% when "books" %}
-    {% assign series = site.books %}
+    {% assign series = site.books | where_exp: "item", "item.hidden != true" | sort: "date" | reverse %}
   {% when "resources" %}
-    {% assign series = site.resources %}
+    {% assign listed_urls = "" %}
+    {% for item in site.data.product-craft.items %}
+      {% assign listed_urls = listed_urls | append: item.url | append: "|" %}
+    {% endfor %}
+    {% for section in site.data.product-craft.sections %}
+      {% if section.cards.intro %}
+        {% assign intro_parts = section.cards.intro | split: "](" %}
+        {% for part in intro_parts offset: 1 %}
+          {% assign linked = part | split: ")" | first %}
+          {% assign listed_urls = listed_urls | append: linked | append: "|" %}
+        {% endfor %}
+      {% endif %}
+      {% for item in section.cards.items %}
+        {% assign listed_urls = listed_urls | append: item.url | append: "|" %}
+      {% endfor %}
+    {% endfor %}
+    {% assign series = "" | split: "|" %}
+    {% assign urls = listed_urls | split: "|" %}
+    {% for url in urls %}
+      {% assign doc = site.resources | where: "url", url | first %}
+      {% if doc and doc.hidden != true %}
+        {% assign series = series | push: doc %}
+      {% endif %}
+    {% endfor %}
 {% endcase %}
 
 {% if series %}
   {% assign adjacent_prev = nil %}
   {% assign adjacent_next = nil %}
   {% assign passed_current = false %}
+  {% assign in_series = false %}
   {% for doc in series %}
     {% if doc.url == page.url %}
       {% assign passed_current = true %}
-    {% elsif doc.hidden != true %}
-      {% if passed_current %}
-        {% unless adjacent_next %}
-          {% assign adjacent_next = doc %}
-        {% endunless %}
-      {% else %}
-        {% assign adjacent_prev = doc %}
-      {% endif %}
+      {% assign in_series = true %}
+    {% elsif passed_current %}
+      {% unless adjacent_next %}
+        {% assign adjacent_next = doc %}
+      {% endunless %}
+    {% else %}
+      {% assign adjacent_prev = doc %}
     {% endif %}
   {% endfor %}
 {% endif %}
 
-{% if adjacent_prev or adjacent_next %}
+{% if in_series and adjacent_prev or in_series and adjacent_next %}
   <nav class="post-adjacent" aria-label="Post navigation">
     {% if adjacent_prev %}
       {% assign prev_title = adjacent_prev.title | markdownify | strip_html | strip %}

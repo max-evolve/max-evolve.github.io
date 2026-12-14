@@ -14,16 +14,13 @@ search: false
 
 # Outputting
 permalink: /:categories/:title/
-# paginate disabled — Thoughtfolio (/posts/) is the single post index
+# paginate disabled — the homepage is the single post index
 # paginate: 5
 # paginate_path: /page:num/
 timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
 
 include:
   - _pages
-  - _posts
-  - _resources
-  - _books
 
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
