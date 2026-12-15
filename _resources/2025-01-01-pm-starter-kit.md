@@ -1,5 +1,5 @@
 ---
-title:  "PM starter Kit"
+title: "PM Starter Kit"
 permalink: /pm-starter-kit/
 toc: false
 toc_label: "Contents"
@@ -7,20 +7,20 @@ toc_label: "Contents"
 
 ## Getting started into product
 
-Note: This is a longer-term path that requires sustained discipline and not everyone will want to or should pursue what's listed here. This is meant to be an exhuastive set of resources and not targetted to your personal situation which you'll need to evaluate. These resources are not meant for securing a PM role but will improve certain skills which may indirectly help with the mindset. 
+Note: This is a longer-term path that requires sustained discipline, and not everyone will want to, or should, pursue what's listed here. This is meant to be an exhaustive set of resources, not one targeted to your personal situation, which you'll need to judge for yourself. These resources are not meant for securing a PM role, but they will build certain skills that may indirectly help with the mindset.
 
-If you are just getting acquainted with the product domain and have no idea where to begin with, start by getting answers to the following questions
+If you are just getting acquainted with product and have no idea where to begin, start by getting answers to the following questions.
 
 1. **What exactly does a Product Manager do?**
     
     A PM job might sound cool on the surface and can be pretty different from what you thought it to be. Start off with the [basics of a Product Manager Role](https://www.youtube.com/watch?v=ntzB9pGsD3E&t=14s) from Product school to get a gist. If you are already aware about the basics, skip to this presentation by Sachin Rekhi on [the art of Product management](https://www.youtube.com/watch?v=huTSPanUlQM) which beautifully encapsulates how a PM is responsible for driving the vision, strategy and execution of a product. Also, checkout this [link](https://www.altexsoft.com/blog/business/product-management-main-stages-and-product-manager-role/). Some points which are note-worthy here are:
     
-    - The responsibilities for a PM varies to a high extent from company to company
+    - A PM’s responsibilities vary a lot from company to company
     - Sometimes, it gets confused with [Project Management](https://www.productplan.com/learn/product-management-versus-project-management/) or even [Program Management](https://www.productplan.com/learn/product-management-vs-program-management/)
     
 2. **What does it take to be a GREAT PM?**
     
-    If you are to take this plunge, you should know what it takes to be in the top 5% of the community. Let’s begin with the skills that a PM should pickup:
+    If you are going to take this plunge, you should know what it takes to be in the top 5% of the community. Let’s begin with the skills a PM should pick up:
     
 
 **Hard Skills**
@@ -40,7 +40,7 @@ If you are just getting acquainted with the product domain and have no idea wher
 - Design thinking
 - High Agency
 
-Shreyas Doshi in [one of his talks](https://www.youtube.com/watch?v=db8u5wURIVU&t=742s) had put across this comprehensive list of skills sets for a PM. 
+Shreyas Doshi, in [one of his talks](https://www.youtube.com/watch?v=db8u5wURIVU&t=742s), put across this comprehensive list of skill sets for a PM. 
 
 ![](/assets/images/pm_skills.png)
 
@@ -87,12 +87,12 @@ Go for this if you want to get acquainted with the concepts of a product develop
 - [Andrew Chen (ex- Growth, Uber) - Essays on network effects, growth hacking, and tech](https://andrewchen.co/)
 - [Brandon Chu (Shopify) - The Black Box of Product Management](https://blackboxofpm.com/)
 
-### More resources (but don't kill yourself - pick and chose)
+### More resources (but don't kill yourself — pick and choose)
 
 - [Sachin Rekhi's Top Resources for PMs](https://www.sachinrekhi.com/top-resources-for-product-managers)
 - [The Ultimate Product Management Guide](https://www.learnpmwith.me/resources/)
 - [Some classic blogs](https://medium.com/product-to-product/50-product-management-blogs-you-should-be-reading-92617b70dc12). My personal favs are Silicon Valley Product Group, First Round Review and Julie Zhuo. 
-- [Books, arcticles and newsletter suggestions](https://medium.com/quitgenius-product/product-reading-list-48e9faddd987)
+- [Books, articles, and newsletter suggestions](https://medium.com/quitgenius-product/product-reading-list-48e9faddd987)
 
 
 ## For specific areas of product management
@@ -128,7 +128,7 @@ Go for this if you want to get acquainted with the concepts of a product develop
 3. The Design of Everyday Things by Don Norman - this is a basic book for UX
 4. Conversational Design by Erika Hall - it's about conversational design but it is also a pretty good starter for anybody learning to think about what a user's experience is actually like.
 5. Another handy web reference for any UX related fundamentals is [here](https://www.nngroup.com/articles/). This was founded by Don Norman too.
-6. Thinking Fast & Slow - Daniel Kaehman has a lot of UX design best practices rest on insights from this book. This is a lot to get through, so treat it as a reference book. Some really eye-opening research in there.
+6. Thinking, Fast and Slow, by Daniel Kahneman. A lot of UX design practice rests on insights from this book. This is a lot to get through, so treat it as a reference. Some really eye-opening research in there.
 7. Other notable books are Don't Make Me Think, Hooked, Emotional Design, Just Enough Research.
 
 

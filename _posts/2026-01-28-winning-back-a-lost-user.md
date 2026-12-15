@@ -14,7 +14,7 @@ Then, 3 days later, I get this email.
 
 I hadn’t reached out to support or asked for help. This was proactively sent based on their error logs.
 
-Probably, this what productivity gains with AI could look like?
+Probably, this is what productivity gains with AI could look like.
 
 Some organisations are still struggling to meet basic SLAs on customer support, while others are using signals like these to actively reach out and win back users who have already churned.
 

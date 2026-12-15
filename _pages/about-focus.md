@@ -23,7 +23,7 @@ I learned to look across the whole journey, understand where needs collide, and 
 
 ## Working with developers
 
-In 2023, I joined Snyk and stepped into enterprise software and developer security. The users and problems were different, but a similar underlying challenge: making something complex useful in the moment. 
+In 2023, I joined Snyk and stepped into enterprise software and developer security. The users and problems were different, but the underlying challenge was similar: making something complex useful in the moment. 
 
 I became interested in how developers and security teams could find and fix vulnerabilities without losing the flow of their work. More recently, that curiosity has led me to AI. I’m interested in how it can help people move from a difficult question to a useful outcome.
 

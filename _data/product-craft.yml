@@ -14,7 +14,7 @@ sections:
         - title: "Data to Product Transition"
           url: /data-to-product-transition/
           summary: From data work into a product role.
-        - title: "PM starter Kit"
+        - title: "PM Starter Kit"
           url: /pm-starter-kit/
           summary: A longer path for the skills worth building.
   - title: Product Manager Interviews
@@ -30,7 +30,7 @@ sections:
           summary: Frameworks and sample answers.
         - title: "Product Execution"
           url: /product-execution-questions/
-          summary: Set a goal and root-cause analysis.
+          summary: Set a goal and find the root cause.
         - title: "A/B test"
           url: /ab-test-question-guide/
           summary: Design and read an experiment.
@@ -39,7 +39,7 @@ sections:
           summary: Market, moat and tradeoffs.
         - title: "Estimation"
           url: /estimation-questions/
-          summary: Structure and sanity checks.
+          summary: Quantifying users, market size, or demand.
         - title: "Behavioural"
           url: /behavioural-questions/
           summary: Tell stories that engage.

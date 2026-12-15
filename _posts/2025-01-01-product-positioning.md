@@ -36,7 +36,7 @@ Let’s take Slack’s example.
 
 - **Positioning:** “Where work happens”
     - The idea is to be seen as the central hub for work, not just a chat tool
-- **Messaging:** The themes they keep reinforcing in across all communication channels:
+- **Messaging:** The themes they keep reinforcing across all communication channels:
     - Bring your team together
     - Organise conversations into channels
     - Integrate with all your tools

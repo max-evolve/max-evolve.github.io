@@ -4,7 +4,7 @@ permalink: /be-a-builder-or-a-seller/
 date: 2026-02-18
 ---
 
-Over the past year, I've slowly come to a strong belief: in the post AI era, you either need to be a builder or a seller. Increasingly, the expectation is that people should be able to do both.
+Over the past year, I've slowly come to a strong belief: in the post-AI era, you either need to be a builder or a seller. Increasingly, the expectation is that people should be able to do both.
 
 You were always more valuable if you could do both, even pre-AI. Think of early founding team members who had a broad set of capabilities with enough depth to execute. What's changing now is that this is no longer just an advantage. It is becoming the expectation even within formalized roles at larger companies.
 

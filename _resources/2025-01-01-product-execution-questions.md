@@ -11,14 +11,14 @@ Execution interviews are squarely left-brain-type exercises. Can you reason with
 - Execution
 - Debugging
 
-Execution questions can fall into the following 3 broad categories:
+Execution questions fall into these four categories:
 
 1. North star / Success Metrics
 2. Root Cause Analysis (RCA)
 3. Tradeoff evaluation 
 4. A/B Testing
 
-The north star and RCA type questions are the most common ones and where you should spend 80% of your time practicing these. Let's deep dive into all 4 types of these questions. 
+North-star and RCA questions are the most common, so spend about 80% of your practice time on them. Let's go through all four types. 
 
 ## **Question Type #1:** North Star / **Success Metrics**
 
@@ -27,7 +27,7 @@ Sample questions of this type are:
 - What's the most important metric for Airbnb?
 - What metrics would you track upon launching a new e-commerce website?
 
-Metrics questions test your ability to reason about and apply metrics. I solved these using the the ["GAME" framework](https://hackernoon.com/metrics-game-framework-5e3dce1be8ac) which is an effective way to think about metrics:
+Metrics questions test your ability to reason about and apply metrics. I solved these using the ["GAME" framework](https://hackernoon.com/metrics-game-framework-5e3dce1be8ac), which is an effective way to think about metrics:
 
 - **G**oal: Define goals for the product. What is our product vision? Where do we see the product growing in the next five years?
 - **A**ctions: What actions do we want our users to take that support these goals?
@@ -40,7 +40,7 @@ In this question, let's try to apply the GAME framework that we had mentioned ab
 
 ### **Goal**
 
-First, let's define the overall goal for YouTube as a organisation. There are a variety of goals we can select, and they would all be great answers. Overall, YouTube's goal is to provide entertaining and educational video content to users. YouTube also has a subscription plan, called YouTube Red, that charges users a monthly subscription fee to access premium and ad-free content. Some reasonable goals could be: user retention or engagement. In this case, let's select user engagement as the key metric - YouTube wants to see its users getting the most out of the platform.
+First, let's define the overall goal for YouTube as an organisation. There are a variety of goals we can select, and they would all be great answers. Overall, YouTube's goal is to provide entertaining and educational video content to users. YouTube also has a subscription plan, called YouTube Red, that charges users a monthly subscription fee to access premium and ad-free content. Some reasonable goals could be: user retention or engagement. In this case, let's select user engagement as the key metric - YouTube wants to see its users getting the most out of the platform.
 
 *Note: Generally, revenue is NOT a recommended goal. Revenue is usually a byproduct of delivering an incredible and worthwhile user experience. But there could be products which are in the phase where you would want to have monetisation as the goal.*  
 
@@ -64,17 +64,17 @@ The next step is to  define metrics that capture the most important actions from
 - Likes on videos
 - Commenting on videos
 
-Playlist metrics, while helpful, are a currently niche feature and don't capture the overall health of YouTube as a platform. Clicks and visits are helpful to determine interest, but the other actions (likes, comments, and watches) give a clearer sense that the user enjoyed and engaged with the content. In the end, you need to be able to justify why you chose certain actions. Now, let's re-define the above actions with respect to metrics. It's important to be precise here.
+Playlist metrics, while helpful, are currently a niche feature and don't capture the overall health of YouTube as a platform. Clicks and visits are helpful to determine interest, but the other actions (likes, comments, and watches) give a clearer sense that the user enjoyed and engaged with the content. In the end, you need to be able to justify why you chose certain actions. Now, let's re-define the above actions with respect to metrics. It's important to be precise here.
 
 - Average number of likes clicked per user
 - Average video watch time per user
 - Average number of comments per user
 
-These metrics are defined as averages based on per-user metrics, to give a clear sense of user engagement. Note: You could define "Total video watch time for the platform" (Total # of users * Average video watch time per user) too but that will not indicate user level engagement. A high total watch time could just mean a high number of users who are engaged lowly. 
+These metrics are defined as averages based on per-user metrics, to give a clear sense of user engagement. Note: You could define "Total video watch time for the platform" (Total # of users * Average video watch time per user) too but that will not indicate user level engagement. A high total watch time could just mean a high number of users who are barely engaged. 
 
 **Evaluate**
 
-We've defined three key metrics that give us a sense of actions consistent with our goal of helping YouTube boost its user engagem ent. Now, let's think of some risks and potential tradeoffs from these metrics to give a complete answer to the interviewer.
+We've defined three key metrics that give us a sense of actions consistent with our goal of helping YouTube boost user engagement. Now, let's think of some risks and potential tradeoffs from these metrics to give a complete answer to the interviewer.
 
 - One risk: comments are not necessarily a positive user metric. While commenting users are engaged users, they may be frustrated, offended, or disgusted with the content they are viewing. To mitigate this concern, it'd be helpful to use sentiment analysis tools for comments to check if these comments are generally positive or negative in nature.
 - Another risk: watch-time isn't necessarily a positive user metric, when taken to the extreme. Of course, it is beneficial to YouTube to have engaged users on the platform, but many users are nearly addicted to their YouTube viewing habits. If users feel like their time spent on YouTube is a waste, or that they can't help but watch YouTube instead of accomplishing their important life tasks, then perhaps YouTube's attractive influence is actually a downside.
@@ -87,10 +87,10 @@ Sample questions of this type are:
 - Usage of Facebook groups is down by 20%. How would you investigate?
 - If you were the PM for FB dating app, and the users have dropped by 10%. What would you do?
 
-When an interviewer asks you a RCA question, the first thing is to ascertain what are they looking for. There could be two cases:
+When an interviewer asks you an RCA question, the first thing is to work out what they are looking for. There could be two cases:
 
 1. If the interviewer has an exact root cause in mind, then you should sequentially ask them questions to reach the exact root cause
-2. On the other hand, some interviewers won't have an exact root cause in mind but would just want to know your methodology to reach the final root cause. They would want you to cover as much ground as possible and think about all aspects. Hence, the first clarifying question for a RCA question should be to clarify which approach they you prefer you take: 
+2. On the other hand, some interviewers won't have an exact root cause in mind but would just want to know your methodology to reach the final root cause. They would want you to cover as much ground as possible and think about all aspects. Hence, the first clarifying question for an RCA question should be which approach they prefer you take: 
     1. do you want me to sequentially ask you questions and try to reach the final root cause that you have in your mind? 
     2. Or do I layout my methodology and all aspects I would consider?
 
@@ -123,7 +123,7 @@ The methodology can be split into 3 steps:
 **User behaviour on the platform:** 
 
 - **Customer complaints:** support tickets, play store reviews, negative PR on social media?
-- **Break down the user flow to check relational metric drop:** In the user flow, are there **other metrics before this** that may have dropped? This helps narrow down where the problem exactly starts. Example: sign-in flow error may lead to fewer videos being watched because that a pre-requisite
+- **Break down the user flow to check relational metric drop:** In the user flow, are there **other metrics before this** that may have dropped? This helps narrow down where the problem exactly starts. Example: a sign-in error may lead to fewer videos being watched, because signing in is a prerequisite.
 - **Break down the product in the context of its usage:** Example: If people have less engagement in Facebook groups, break down groups: public or private groups to deep dive.
 - Any additional feature that maybe provides a similar value prop to the end user that's likely **cannibalizing** the existing feature?
     - If the cause is a **new feature launch**, dig into the goal for that feature and see what metrics it positively moved. We need to then see if the overarching goal of the company is being met and if we are ok to make the tradeoff of our metric in question going in the negative direction with the new feature metric going in the positive direction.
@@ -152,7 +152,7 @@ Once the root cause is known, we will coordinate with the required teams to fix 
 - So in summary, I would:
     - First ascertain if the drop was local to a particular area or global, gradual or sudden.
     - Second, I would look at **internal** and **external** factors to try to see if I can pinpoint the issue.
-    - Third, if the issue can be fixed immediately, I would collaborate with the teams to make the necessary change. If not, we should spend some time to understand the issue thoroughly and pickup product changes after that.
+    - Third, if the issue can be fixed immediately, I would collaborate with the teams to make the necessary change. If not, we should spend some time understanding the issue thoroughly and pick up product changes after that.
 
 ## **Question Type #3: Tradeoff Evaluation**
 
@@ -179,10 +179,10 @@ These questions are meant to evaluate your ability to analyse and reason tradeof
 **Platform:** More engaged users on the platform | **Users**: Through advertisement users will discover products and services relevant to them. Engagement on the platform will decrease if ads are less relevant while it may increase if users find them super helpful and relevant
 **Platform:** More revenue earned
 **Advertisers:** More products/services sold |
-| What does success of the feature depend on? | Users will benefit differently from a "People you may know" feature depending on their existing number of friends. A new user will find the feature extremely useful to find friends while someone who already has a large number of friends may not benefit at all. An ad might be a better option for such users.  | Relevancy of ads plays a huge role in the success of this feature. Relevancy of the ad would depend on the user history and signals that we have which would inturn depend on the activeness of the user of the platform.  |
+| What does success of the feature depend on? | Users will benefit differently from a "People you may know" feature depending on their existing number of friends. A new user will find the feature extremely useful to find friends while someone who already has a large number of friends may not benefit at all. An ad might be a better option for such users.  | Relevancy of ads plays a huge role in the success of this feature. How relevant an ad is would depend on user history and the signals we have, which in turn depend on how active the user is on the platform.  |
 | Metric | Engagement measured through **time spent on newsfeed/user** | Revenue generated via advertisements measured by **Ad revenue/user** |
 
-If we were to think about rolling these 2 different metrics (time spent and ad revenue/user) into one common metric, we could probably reason that engagement eventually adds to the revenue of the platform and choose revenue as the one common business metric that gets impacted through both features. Afterall more time spent on the platform would eventually mean users are spending more time watching ads and spending on other things (like playing games with friends and making in-game purchases) for the platform to earn revenue. Hence, the common metric could be revenue/user that can be used to compare the 2 features. 
+If we were to think about rolling these 2 different metrics (time spent and ad revenue/user) into one common metric, we could probably reason that engagement eventually adds to the revenue of the platform and choose revenue as the one common business metric that gets impacted through both features. After all, more time spent on the platform would eventually mean users are spending more time watching ads and spending on other things (like playing games with friends and making in-game purchases) for the platform to earn revenue. Hence, the common metric could be revenue/user that can be used to compare the 2 features. 
 
 ## **Question Type #4: A/B Testing**
 
@@ -218,7 +218,7 @@ A/B tests are one of the core tools a product manager can employ for understandi
 ## Sample Practice Questions
 
 - How would you define success for Instagram stories.
-- You are the PM for crisis response, what goal will you set for your team. If an engineer suggested you add a crisis response widget on news feed how would go about making the trade off.
+- You are the PM for crisis response. What goal will you set for your team? If an engineer suggested you add a crisis response widget on the news feed, how would you go about making the trade-off?
 - How would you measure the success of the Instagram story?
 - Metrics for 'Save' feature on Fb pages
 - Measure success of a Roku stick

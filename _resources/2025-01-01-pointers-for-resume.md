@@ -26,7 +26,7 @@ permalink: /pointers-for-resume/
 **Referrals vs Apply through website:**
 
 - Connect with people genuinely to get referrals and be upfront about it. Referrals are usually the best way to get your foot in the door, but not the only way. I have seen people apply through the website, get a call and convert and join the company.
-- Dropping cold messages on linkedin needs to be done in the right manner. Time cap on hearing back from your network (usually 4-5 working days), else apply through the website. Remember that the openings also tend to dry up and they won't stay for long, So, you need to act fast. I have personally had 2 instances where I entered the interview funnel quite late, which meant someone was already offered the job while I was at interview#2 out of 5. In this case, either the company will offer you another opportunity or put you on hold and inform you that the position has been taken up. In my case, it sucked that I was put on hold both times.
+- Dropping cold messages on LinkedIn needs to be done in the right way. Give your network a time cap to reply (usually 4–5 working days); otherwise, apply through the website. Remember that openings also tend to dry up and will not stay open for long, so you need to act fast. I have personally had 2 instances where I entered the interview funnel quite late, which meant someone was already offered the job while I was at interview#2 out of 5. In this case, either the company will offer you another opportunity or put you on hold and inform you that the position has been taken up. In my case, it sucked that I was put on hold both times.
 
 
 **🔗 Relevant links:**

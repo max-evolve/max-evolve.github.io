@@ -6,9 +6,9 @@ date: 2025-05-22
 
 Every year Google I/O feels like a pulse check on where AI is heading, and this year was no different.
 
-In 2024, Google I/O was buzzing with AI, AI and AI. This time it was almost the same, but the focus was largely on models. Faster models, better performing models, cost efficient models. You can pull knobs in any direction to suit your need.
+In 2024, Google I/O was buzzing with AI, AI and AI. This time it was almost the same, but the focus was largely on models. Faster models, better-performing models, cost-efficient models. You can turn the knobs in any direction to suit your need.
 
-The big positive this year was seeing real world applications of the research investments announced in 2024. AI research is now starting to show up in usable products. Still, it feels early days for most consumer adoption. Developer products are where the real disruption has started, with Gemini claiming to be the fastest growing model across coding tools. Jules is there for coding too, but not sure yet what the real play is.
+The big positive this year was seeing real-world applications of the research investments announced in 2024. AI research is now starting to show up in usable products. Still, it feels like early days for most consumer adoption. Developer products are where the real disruption has started, with Gemini claiming to be the fastest-growing model across coding tools. Jules is there for coding too, but I’m not sure yet what the real play is.
 
 Consumer products are seeing a shift in user behaviour:
 
@@ -19,7 +19,7 @@ Some of the future products felt almost unreal:
 
 1. Google Beam for 3D video calling. A hardware product with six cameras stitching videos into a 3D view. Futuristic, but not really AI. Likely an enterprise use-case unless it can be baked into a TV screen.
 2. Personalisation across the platform: smarter email replies using past emails, Gemini app tying into Drive and Calendar for suggestions, and search tuned to your own habits (eg. you like rooftop bars, so the next time you search “restaurants near me”, you get your preferences on top).
-3. Universal AI Assistant - to me, this could be the real game-changer. Powered through “world models”, with the ability to take action on everyday tasks. Summarising a YouTube video, making a table reservation, answering queries. The promise is big, but the risk is -  it goes the Siri way, with demos that look impressive but never land in everyday use.
+3. Universal AI Assistant - to me, this could be the real game-changer. Powered through “world models”, with the ability to take action on everyday tasks. Summarising a YouTube video, making a table reservation, answering queries. The promise is big, but the risk is that it goes the Siri way, with demos that look impressive but never land in everyday use.
 4. Real time speech translation that mimics voice, tone and expressions.
 5. Gemini Live Search with camera and screen sharing.
 

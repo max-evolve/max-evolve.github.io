@@ -18,13 +18,13 @@ Product Strategy questions can be categorised into 3 main buckets:
 ## Broad framework:
 
 - Clarifying questions to scope the problem effectively, state assumptions clearly and confirm
-    - clarify keywords form the question
+    - clarify keywords from the question
     - timeframe / resource constraints
-- Competition: What are their products? What features are different from ours? Where they might be better than us in solving customer problems? Where they might be weak.
-- Broader market: consumer trends, macro environment, forces impact supply-chain etc. Apply Porter 5 forces (suppliers, buyers, new entrants, substitutes)
+- Competition: What are their products? Which features differ from ours? Where might they be better than us at solving customer problems? Where might they be weak?
+- Broader market: consumer trends, the macro environment, forces that affect the supply chain, and so on. Apply Porter's five forces (suppliers, buyers, new entrants, substitutes).
 - Our own business
     - Product / Placement (distribution channels)/ Pricing
-    - Strengths, weakness
+    - Strengths and weaknesses
     - Current strategy
     - Products on the roadmap
 - Tradeoffs
@@ -37,7 +37,7 @@ Product Strategy questions can be categorised into 3 main buckets:
 
 - Fast and convenient
 - Safe
-- Economic conscious
+- Cost-conscious
 
 **Porter 5 forces:**
 
@@ -54,7 +54,7 @@ Product Strategy questions can be categorised into 3 main buckets:
     2. Start owning the supply chain. How do you either build your own fleet or invest in autonomous driving?  
 4. **Substitutes**
     1. Other modes of transportation (public taxis - low)
-    2. Moving things (UPS, Amazon, DHL)is a commodity business - affordable price 
+    2. Moving things (UPS, Amazon, DHL) is a commodity business: affordable price. 
 5. **New entrants** 
     1. Hyperloop
     2. Decentralised transportation networks similar to DeFi
@@ -97,7 +97,7 @@ Broad framework to answer such questions:
     5. Direct marketing: Google's online advertising of its own products is a direct approach to reach customers. For instance, the company advertises its Google Ads service via Gmail, such that the advertisements are shown to users who have a history of searching for digital advertising solutions. Thus, the business directly promotes its products to individual customers based on personal usage data, such as device location and search history. In this case, the granularity and specificity of showing personalized or semi-personalized ads to online users can be considered as a form of direct marketing. 
 4. Pricing and Pricing strategies  
     1. Freemium pricing: Gmail free for consumers but paid for business
-    2. Market-oriented pricing: Pixel and cromecast
+    2. Market-oriented pricing: Pixel and Chromecast
     3. Penetration pricing: Google cloud platform
     4. Value-based pricing: Ads
 
@@ -112,5 +112,5 @@ Broad framework to answer such questions:
 - Imagine you're the CEO of Apple — what product would you eliminate from the lineup?
 - If you were a VC, would you be more bullish on AR or VR?
 - Why do you think Microsoft bought LinkedIn?
-- Facebook is expanding into travel to compete with AirBnB — should they build a standalone app or integrate new travel features in the core Facebook experience?
+- Facebook is expanding into travel to compete with Airbnb. Should they build a standalone app or integrate new travel features into the core Facebook experience?
 - If you were the CEO of LEGO, what new product line would you come up with to increase revenue?

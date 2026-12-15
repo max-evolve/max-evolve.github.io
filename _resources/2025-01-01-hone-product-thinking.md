@@ -3,21 +3,21 @@ title: "Hone Your Product Thinking"
 permalink: /hone-product-thinking/
 ---
 
-The best PMs I know are early adopters of the latest products. They try dozens of apps, tear them down, and develop an eye for what makes an app tick. It's the repeated process of learning, feedback, and iteration that both improves the product and the builder's sense of what makes for an improved product. This is one of the most sought after skill. Deconstruct products that you use on a daily basis. 
+The best PMs I know are early adopters of the latest products. They try dozens of apps, tear them down, and develop an eye for what makes an app tick. It's the repeated process of learning, feedback, and iteration that both improves the product and the builder's sense of what makes for a better one. This is one of the most sought-after skills. Deconstruct products that you use on a daily basis. 
 
 - Every week, try at least one new product, feature, or service and think deeply about it. Share your thoughts on it with your friends. This way you will create a portfolio of product deconstructs.
 - Every week, have at least one conversation or reflection about how a specific product decision impacts its intended audience.
 
 ## What is deconstruction?
 
-Deconstruction involves critical thinking and answer some questions with regards to the product! 
+Deconstruction involves critical thinking, and answering a few questions about the product. 
 
 | **What works?** | **What doesn't work?** | **How to improve it further?** |
 | --- | --- | --- |
-| Describe what features in the product for you? | Describe what features DON'T work in the product for you? | How would you compete with this product? |
+| Describe which features work for you. | Describe which features don't work for you. | How would you compete with this product? |
 | Explain why it works?  | Explain why it doesn't work? How would you fix this problem? | What can make this product 10x better? |
 
-Do this for every product that you use and dig deeper into specific flows that you may not have discovered before? Create a portfolio of all your deconstructs. 
+Do this for every product you use, and dig deeper into specific flows you may not have found before. Create a portfolio of your deconstructions. 
 
 ## Exercises to build a better product intuition
 
@@ -30,7 +30,7 @@ To get better at identifying the key components, establish a shallow working kno
 
 ### **Exercise 2**
 
-Practice articulating why the 3-4 components you chose (among the 10+ components in a typical PM framework) makes a material difference in increasing the chance of success for an app. For every product sense interview question, ask yourself:
+Practice articulating why the 3–4 components you chose (among the 10+ components in a typical PM framework) make a material difference to an app's chance of success. For every product sense interview question, ask yourself:
 
 > I'm the real CEO for this product. What do I absolutely need to get right to win in this market?
 > 
@@ -44,7 +44,7 @@ Interviewers are looking for interviewees who treat every pixel as an intentiona
 
 ### Exercise 3
 
-Go to the App Store and **download the top five apps from each category**. Then, **use pencil and paper to copy the design**, and do this a few times for each app. Copying designs on paper helps you clearly see the nuances in product decisions. Once you're familiar with the design patterns and ask yourself:
+Go to the App Store and **download the top five apps from each category**. Then, **use pencil and paper to copy the design**, and do this a few times for each app. Copying designs on paper helps you clearly see the nuances in product decisions. Once you're familiar with the design patterns, ask yourself:
 
 1. What were the PM's goals for the app?
 2. What types of users is the PM building for?
