@@ -4,22 +4,22 @@ permalink: /bad-products-successful/
 date: 2021-11-22
 ---
 
-Let's begin by defining what a successful product is. **Successful products** solve a **problem fully** for users and deliver a delightful user experience. The experience is so good that a user would even happily pay for getting their problem solved. 
+Let's begin by defining what a successful product is. **Successful products** solve a **problem fully** for users and deliver a delightful user experience. The experience is so good that a user would happily pay to get their problem solved. 
 
-On the other hand, a **bad and successful product** solves a **problem but only partially** **or** **inefficiently** and doesn't deliver a delightful experience. As a user, one doesn't feel like coming back but would still need to come back since there is nothing better out there in the market to solve their problem. Or there might be some other products which are just marginally better from the existing solution and the friction to adopt them is just too high for users to switch. 
+On the other hand, a **bad and successful product** solves a **problem but only partially** **or** **inefficiently** and doesn't deliver a delightful experience. As a user, one doesn't feel like coming back but would still need to come back since there is nothing better out there in the market to solve their problem. Or there might be other products that are only marginally better than the existing solution, and the friction of adopting them is too high for users to switch. 
 
 Diving a bit deeper into some of the aspects of "bad and successful" products:
 
-- "**Good" or "Bad" depends on the user segment" - what may be a bad product for one user may be a good product for another user.
-- "**Bad" but only from a specific aspect" - I wouldn't call these "bad products" as they do solve a problem fully but they are viewed as poor in a certain aspect:
+- **"Good" or "Bad" depends on the user segment.** What may be a bad product for one user may be a good product for another.
+- **"Bad," but only in a specific way.** I wouldn't call these bad products, because they do solve a problem fully, but they are viewed as poor in a certain aspect:
     - **poorly designed** - Jira, Tally, Amazon
     - **poorly modelled business -** Blockbuster's majority revenue came from charging late fees to customers. One can't have a sustainable longer-term model built out of making users feel bad, hence I would term this as a poor business model
 
 **How do bad products become successful?**
 
-When a problem is solved partially by a product but users still continue using it because of the lack of any other alternative way to solve their problem fully, these products start becoming successful. I'll call these successful "businesses" rather (most cases earning revenue and profit) but not successful products as the vast majority of users feel little value and still hesitatingly continue to pay for this value. Example: subscription based dating apps where you'd pay if you still haven't derived the value from the product i.e you are still paying because you still haven't been able to go on a good date. You'd stop paying if you were no longer single and dating someone. 
+When a problem is solved partially by a product but users still continue using it because of the lack of any other alternative way to solve their problem fully, these products start becoming successful. I'll call these successful businesses (in most cases they earn revenue and profit) rather than successful products, because the vast majority of users feel little value and still continue to pay, reluctantly, for that value. Example: subscription-based dating apps, where you keep paying because you still haven't been able to go on a good date. You'd stop paying if you were no longer single and dating someone. 
 
-**How do good products turning bad (intentionally or unintentionally) for a particular segment?**
+**How do good products turn bad (intentionally or unintentionally) for a particular segment?**
 
 It might be the case that a product is no longer a great experience for some part of the user segment i.e product market fit (PMF) has degraded for this segment but the product still delivers value to another user segment. These are still successful products since they deliver value to a decently sized segment if not the majority of the TAM. PMF degrades over time for a certain user segment because of 2 reasons -
 

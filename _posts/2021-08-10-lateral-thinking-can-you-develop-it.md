@@ -4,7 +4,7 @@ permalink: /lateral-thinking-can-you-develop-it/
 date: 2021-08-10
 ---
 
-After a discussion with a friend today, I realised how certain problems need a different lens to look them from. This different lens can open up multiple approaches to solving that problem.  
+After a discussion with a friend today, I realised how certain problems need a different lens to look at them through. This different lens can open up multiple approaches to solving that problem.  
 
 **What is lateral thinking?** 
 
@@ -38,7 +38,7 @@ Both make you pause because your brain instantly fills in gaps. You assume the s
 
 That’s really what lateral thinking is: moving sideways when your mind wants to go straight ahead. It’s not about being clever or finding trick answers, it’s about questioning the frame you’re using to look at the problem. The shift doesn’t come from thinking *harder,* it comes from thinking *differently.* Sometimes the most useful question is: “what assumption am I making here?”
 
-The road to out-thinking people wouldn’t come from first or second-order thinking. It comes from seeing the same thing from an unconventional or a non-linear lens that other people can’t see. So yes, lateral thinking can be developed. It comes from practicing how to frame the same problem through different lenses and from stepping back to continuously question our assumptions. If this topic resonated with you, here are a few articles you might find interesting.
+The road to out-thinking people doesn’t come from first- or second-order thinking. It comes from seeing the same thing through an unconventional, non-linear lens that other people can’t see. So yes, lateral thinking can be developed. It comes from practicing how to frame the same problem through different lenses and from stepping back to continuously question our assumptions. If this topic resonated with you, here are a few articles you might find interesting.
 
 - [https://fs.blog/2016/04/second-order-thinking/](https://fs.blog/2016/04/second-order-thinking/)
 - [https://fs.blog/mental-models/#general_thinking_concepts](https://fs.blog/mental-models/#general_thinking_concepts)

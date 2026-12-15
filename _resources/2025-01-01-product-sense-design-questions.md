@@ -3,7 +3,7 @@ title: "Product Sense / Design Questions"
 permalink: /product-sense-design-questions/
 ---
 
-Product questions are the heart and soul of PM interviews. They're the most unique to the product management role, and, in my opinion, the most fun. In general, product sense of design questions test your:
+Product questions are the heart and soul of PM interviews. They're the most unique to the product management role, and, in my opinion, the most fun. In general, product sense and design questions test your:
 
 - Creative ability
 - Understanding of user-centric design
@@ -12,7 +12,7 @@ Product questions are the heart and soul of PM interviews. They're the most uniq
 - Strategy
 - Passion
 
-## Product sense questions most take the following form of
+## Product sense questions mostly take one of these forms
 
 - Design a product to handle a problem X
 - Improve an existing product Y
@@ -22,7 +22,7 @@ The above 2 are the most common type of product sense questions that you'll be a
 - How would you redesign the 911 system?
 - Design a product or feature that addresses toxic "trolling" on the internet.
 
-A framework I follow to answer these type of questions is: 
+A framework I follow to answer this type of question is: 
 1. **Ask clarifying questions and state any assumptions.** Stating assumptions is very important as it indicates that you are thinking through multiple aspects. ****Some questions that you might want to clarify are:
     1. Why do we want to do this? 
     2. Is there any particular reason for building this product or considering this improvement? Maybe we have gotten some feedback from customers, or there is some new information in the market. This will help you answer the first section of the framework. 
@@ -33,7 +33,7 @@ A framework I follow to answer these type of questions is:
     
     For example, as a Facebook PM, design a dating app. We know Facebook wants "to connect communities and bring the world together," so a reasonable user goal for a FB dating app would be "to help people form meaningful and deeper connections for long-term dating." 
     
-    There could be some other long-term strategic goals which is fulfilled for the main platform through the new product like which are worth mentioning and confirming with the interviewer:
+    There could be other long-term strategic goals that the new product fulfils for the main platform, and which are worth mentioning and confirming with the interviewer:
     
     - Growth - acquiring new users
     - Engagement and Retention - increase in the stickiness of the platform
@@ -44,34 +44,34 @@ A framework I follow to answer these type of questions is:
     2. Think about the use case (athletics, fashion accessory - how is the product used?)
     3. Think about usage frequency (sceptics, rookies, die hard - how often is the product used?)
     
-    Example: A dating app could have the following user segments: 1)heterosexual population 2)homosexual population. In order to prioritise one of these segments, consider 1) how big is the (TAM) total addressable market? and 2) how acute is the problem for each segment?
+    Example: A dating app could have the following user segments: 1) the heterosexual population and 2) the homosexual population. To prioritise one of these, consider 1) how big the total addressable market (TAM) is, and 2) how acute the problem is for each segment.
     
 
 4. **Pain points / opportunities to be defined for the selected user segment** — what are some areas of difficulty for the user segment? 
     
-    *Practice this a lot because this is the most critical part.* Breakdown the user journey and then think about pain points at each step. Eg: Build an app to improve the experience of moving to a new city. User journey and pain points for a selected user segment of New-Grads: 
+    *Practice this a lot, because this is the most critical part.* Break down the user journey and then think about pain points at each step. For example, build an app to improve the experience of moving to a new city. User journey and pain points for a selected segment of new graduates: 
     
     1. Flying themselves to the new city - Solved problem / no identifiable pain points as it involves booking the tickets which the company does
     2. Getting their belongings (high volume) - Logistics issues and when to transfer and where? You typically schedule this to come later
-    3. Finding a permanent home in 30days - Big problem being looked at by the likes of Zoopla, rent a room etc.  
-    4. **Setting up the home** - Buy furniture, decor and make it your home away from home
-    5. Build a social life in a new city - make a new friend circle, find places to hangout
+    3. Finding a permanent home in 30 days. A big problem, already being looked at by the likes of Zoopla and spare-room sites.
+    4. **Setting up the home.** Buy furniture and decor, and make it your home away from home.
+    5. Build a social life in a new city: make a new circle of friends, and find places to hang out.
     6. Figure out the admin work - setup/move bank accounts, register with your nearest doctor, discover gyms nearby etc.  
     
-    Now try to narrow the focus and see what's the highest priority problem. Sprinkle in some competitive info for this space - there are already apps solving for discovering connections; think of how our product will stand out - pick up a unique problem. Inorder to prioritise one pain point from this list, we'll pick the pain point that causes the highest impact to the goal that we had set, so look at it from 2 lenses:
+    Now try to narrow the focus and see what the highest-priority problem is. Sprinkle in some competitive context for this space. There are already apps for discovering connections, so think about how this product will stand out and pick a problem that is distinctive. To prioritise one pain point from this list, pick the one with the highest impact on the goal you set, and look at it through two lenses:
     
     1. How **acute** is this problem?
     2. How **frequent** is the problem? 
     **Setting up a home** seems like an acute problem.
     
 
-5. **Ideate and solve by building features/products** that address the above pain points. Focus on the user experience and describe it in detail. How does it work? What value does it provide? There's no strict formula for this, but I recommend keeping it punchy and concise. Start by naming the 2-3 solutions clearly and self-explanatorily, then dive into a brief description of each. To make this even better, think on aspects like the below (these are not exhaustive but just to make you think!): 
+5. **Ideate and solve by building features/products** that address the above pain points. Focus on the user experience and describe it in detail. How does it work? What value does it provide? There's no strict formula for this, but I recommend keeping it punchy and concise. Start by naming the two or three solutions clearly, in a way that explains itself, then dive into a brief description of each. To make this even better, think on aspects like the below (these are not exhaustive but just to make you think!): 
     - **Add a unique insight that ties back to customer needs.** For example, when considering furniture rental solutions, we might recognize and say that today's millennials want to conform to society while maintaining their individuality. They desire a "home away from home" feeling.
     - Suggest how you would market the product - Engage influencers to curate pre-defined  themes for the rental home
-    - Suggest if the solution can be expanded to outside the target that you took. eg. new families, recent retirees moving cities can use the same solution if we adapt if by.
+    - Suggest whether the solution can expand beyond the segment you chose. For example, new families and recent retirees moving cities can use the same solution if you adapt it.
     - Business model innovation: Offer pre-defined clusters and themes (modern, minimal, boho/artsy) through partnerships with apartment complexes, including a percentage rent add-on for furnished units.
 
-6. **Solution prioritisation** according to the the highest return on investment (ROI) where ROI is measured through:
+6. **Solution prioritisation** according to the highest return on investment (ROI), where ROI is measured through:
 - **Impact** - impact to the goal that we had set out
 - **Effort** - resources and time that will be used to build the particular solution
 - **Tradeoffs** **/ Risks** of the solution - the best practice is to sprinkle these while you are describing your solutions and ask if the interviewer wants you to go into the details here. 
@@ -120,7 +120,7 @@ Let's say your product sense interview question asks you to build an apartment h
 1. How would you improve google maps?
 2. How would you reduce gmail storage size?
 3. How would you improve restaurant search for a food delivery app?
-4. What's you fav google product? What do you like and not like about it?
+4. What's your favourite Google product? What do you like and not like about it?
 5. If you were to build the next killer feature for facebook, what would it be?
 6. If you are the PM in the Google search web spam team, how would you detect duplicate websites?
 7. Design Fb product for children

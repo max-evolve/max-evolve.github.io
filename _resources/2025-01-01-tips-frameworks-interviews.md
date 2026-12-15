@@ -16,9 +16,9 @@ permalink: /tips-communication-interviews/
 **Keep in mind for all interviews**
 - Address the interviewer by their first name in certain cases (can be used to get back attention and creates a personal connection)
     - Let me know if that sounds ok, Mark?
-- Always give anecdotes from your life to backup certain claims. This also puts you in the user shoes first hand.
+- Always give anecdotes from your life to back up certain claims. This also puts you in the user's shoes.
 - Try to create a personal connection with the interviewer by asking questions about themselves as well while they give an introduction or later post the interview
-- Don't be dull! Be intersting, happy and the authentic you.
+- Don't be dull. Be interesting, happy, and the authentic you.
 - If you are stuck:  
     1. Breathe 
     2. Be honest and ask for specific guidance - I am thinking about xyz in this direction. Do you think this looks good to proceed with?
@@ -26,7 +26,7 @@ permalink: /tips-communication-interviews/
 
 **Frameworks**
 1. **Passive and active checkins** - have a right mix.  Get this in every 2-3 mins but don't overdo. 
-    1. Passive - I am now going to move on point-2 unless you have anything else you have to add or you want to redirect me? I'll move on point-2 
+    1. Passive. I am now going to move on to point 2, unless you have anything else to add or you want to redirect me. I'll move on to point 2. 
     2. Active - I have just spoken about this and I am going to cover xyz in my next part. Does that sound ok?
 2. **Triangle method** - Have a structure and outline it in the beginning. Have 3 points. 
 3. **Always mention tradeoffs/risks** and how you would mitigate them. This emphasises that you are thinking holistically**.** Example: While building a feature that collects a lot of user data, talk about how you would respect the data privacy of users and how you would lay a great emphasis on ensuring security and that it's not traded to other companies. Maybe to mitigate risk you'll have a standby statement from the PR team.  
@@ -38,7 +38,7 @@ permalink: /tips-communication-interviews/
         - News
         - Search
     2. **Give context** - Talk more about the growth potential of each individually
-    3. **Pick and articulate why** - Radically successful will be xyz in my opinion and Why? Based on competition - search is dominant and is google backbone. No current formidable competition for search. 
+    3. **Pick and articulate why.** The radically successful one will be xyz, in my opinion, and why? Based on competition, search is dominant and is Google's backbone. There is no formidable competition for search right now. 
 
 
 

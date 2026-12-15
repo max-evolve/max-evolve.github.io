@@ -11,7 +11,7 @@ Most estimation questions will probably ask you to estimate something you have n
 
 ### **1. Estimate via proxy**
 
-An excellent method to estimate a number is to figure out another related and known number. Instead of trying to just guess how many cars in Seattle, we can hypothesize that the number of cars is directly related to the number of families in the area. This latter quantity is definitely easier to derive a number for. Eg: [Self Driving Car](/self-driving-cars-mapping/) 
+An excellent method to estimate a number is to figure out another related and known number. Instead of trying to guess how many cars there are in Seattle, we can hypothesize that the number of cars is directly related to the number of families in the area. This latter quantity is definitely easier to derive a number for. Eg: [Self Driving Car](/self-driving-cars-mapping/) 
 
 Once we have our related quantity, all we need to do is scale that number up or down. For example, if we assume there are 300,000 households in Seattle, it doesn't mean there are 300,000 cars in Seattle. Each household may have, on average, 2 cars. So that means there are `300,000 households * 2 cars` = **600,000 cars in Seattle**.
 
@@ -40,7 +40,7 @@ And then each of those can be broken down further as the next step.
 
 - [How many self-driving cars does it take to map the entire continental U.S. in one year?](/self-driving-cars-mapping/)
 
-- Estimate the revenue of AirBnB
+- Estimate the revenue of Airbnb
 - How many ping-pong balls fit in a helicopter?
 - How much money does it cost Google Photos to store unlimited data for its users?
 - How much laundry detergent is used every year, across the world?
@@ -50,11 +50,11 @@ And then each of those can be broken down further as the next step.
 - How many trees exist on Earth?
 - Estimate Dropbox's annual financial costs.
 - How many earphones have been sold in the US in the past year?
-- How much does a schoolbus weigh?
+- How much does a school bus weigh?
 
 ## **For PM estimation questions, it's useful to develop a bit of intuition about numbers, and to memorize a few key ones. Here's a list that we recommend PM interviewees be familiar with.**
 
-Please keep in mind. This fact sheet is NOT meant to be memorized. Use this guide to get a general sense of numbers and sizes. This fact sheet is intentionally brief, since many PM interviewees often mistakenly spend wasted hours memorizing numbers, when it's rarely relevant for the interview.
+Please keep this in mind. This fact sheet is not meant to be memorized. Use this guide to get a general sense of numbers and sizes. It is intentionally brief, since many PM interviewees mistakenly spend hours memorizing numbers, when that is rarely relevant for the interview.
 
 - US population: 300M
 - California population: 40M

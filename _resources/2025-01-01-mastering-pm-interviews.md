@@ -28,10 +28,10 @@ Often, some companies also add the following two rounds:
 - [Estimation](/estimation-questions/)
 
 ### **Mock interviews**
-I cannot stress the importance of mocks enough. For me, they've been the single biggest factor that improved my ability to showcase the right skills for different kind of interviews. 
+I cannot stress the importance of mocks enough. For me, they've been the single biggest factor in my ability to show the right skills for different kinds of interviews. 
 
 **Which platform is the best for finding practice partners?** 
-[Stellarpeers](https://stellarpeers.com/) is hands down the best community I have come across to identify PMs for mocks. I personally identified 3-4 PMs who matched the same level and could give some solid feedback and stuck to repeating sessions with them. I have tried other communities like the one by [Lewis Lin](https://www.lewis-lin.com/blog/2016/8/22/pm-interview-practice-partner-community) for finding interview practice partners as well. It didn't work much for me as I was looking for experienced PMs while this one had PMs across the board. My suggestion would be to keep practicing till you can consistently get a hire decision on your mock interviews for you last 3-4 sessions. You can then start to apply for the companies you are dead serious about. 
+[Stellarpeers](https://stellarpeers.com/) is hands down the best community I have come across to identify PMs for mocks. I personally identified 3-4 PMs who matched the same level and could give some solid feedback and stuck to repeating sessions with them. I have tried other communities like the one by [Lewis Lin](https://www.lewis-lin.com/blog/2016/8/22/pm-interview-practice-partner-community) for finding interview practice partners as well. It didn't work much for me as I was looking for experienced PMs while this one had PMs across the board. My suggestion would be to keep practising until you can consistently get a hire decision on your mock interviews for your last 3–4 sessions. You can then start to apply for the companies you are dead serious about. 
 
 Ideally, you should have a list of firms researched and segregated into tier-3, tier-2 and tier-1 (couple of firms in each) and start interviewing from the bottom tier. Tier-3 companies are the ones which are meant to boost your confidence for real world interviews but you don't want to join them. Tier-2 companies are good enough to join and you'll happily go if all else fails while tier-1 is your dream segment where you'd be the happiest to join! 
 
